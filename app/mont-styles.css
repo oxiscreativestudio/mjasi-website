@@ -1,0 +1,149 @@
+/* Mont Thin */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Thin.otf") format("opentype");
+  font-weight: 100;
+}
+
+/* Mont Thin Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+/* Mont ExtraLight */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+}
+
+/* Mont ExtraLight Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-ExtraLightItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+}
+
+/* Mont Hairline */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Hairline.otf") format("opentype");
+  font-weight: 300;
+}
+
+/* Mont Hairline Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-HairlineItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+/* Mont Light */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Light.otf") format("opentype");
+  font-weight: 400;
+}
+
+/* Mont Light Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-LightItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Mont Book */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Book.otf") format("opentype");
+  font-weight: 500;
+}
+
+/* Mont Book Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-BookItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Mont Regular */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Regular.otf") format("opentype");
+  font-weight: 600;
+}
+
+/* Mont Regular Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-RegularItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Mont SemiBold */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-SemiBold.otf") format("opentype");
+  font-weight: 700;
+}
+
+/* Mont SemiBold Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-SemiBoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* Mont Bold */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Bold.otf") format("opentype");
+  font-weight: 800;
+}
+
+/* Mont Bold Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-BoldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+}
+
+/* Mont Heavy */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Heavy.otf") format("opentype");
+  font-weight: 900;
+}
+
+/* Mont Heavy Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-HeavyItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* Mont Black */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-Black.otf") format("opentype");
+  font-weight: 950;
+}
+
+/* Mont Black Italic */
+@font-face {
+  font-family: "Mont";
+  src: url("/fonts/mont/Mont-BlackItalic.otf") format("opentype");
+  font-weight: 950;
+  font-style: italic;
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="56" fill="#25215d"/>
+  <path d="M128 108h256v32H128z" fill="#edd899"/>
+  <text x="256" y="286" fill="#fff" font-family="Arial, sans-serif" font-size="122" font-weight="700" text-anchor="middle">MJASI</text>
+  <path d="M128 344h256v24H128z" fill="#1782c5"/>
+  <text x="256" y="414" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="2" text-anchor="middle">MUBAS JOURNAL</text>
+</svg>
