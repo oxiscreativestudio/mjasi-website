@@ -12,7 +12,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ChevronRight } from "@/components/ui/icons"
 
-interface HeroSectionProps {
+export interface HeroSectionProps {
     /** Badge/tag above the title */
     badge?: string
     badgeColor?: string

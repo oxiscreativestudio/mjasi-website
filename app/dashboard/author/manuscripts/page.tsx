@@ -11,7 +11,6 @@ import { StatusBadge } from "@/components/status-badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { Plus, Search, Eye, Edit } from "@/components/ui/icons"
 import Link from "next/link"
-import type { ManuscriptStatus } from "@/lib/types"
 import { CategoryBadge } from "@/components/ui/category-badge"
 
 export default function AuthorManuscriptsPage() {
@@ -35,7 +34,7 @@ function ManuscriptsListContent() {
 
   const manuscripts = data?.data || []
 
-  const canEdit = (manuscriptStatus: ManuscriptStatus) => {
+  const canEdit = (manuscriptStatus: string) => {
     return ["submitted", "revision_required"].includes(manuscriptStatus)
   }
 

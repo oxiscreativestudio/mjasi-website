@@ -9,7 +9,6 @@ import { useAuth } from "@/contexts/auth-context"
 import { useResendVerificationEmail } from "@/hooks/use-api"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { Loader2, AlertCircle, CheckCircle, Mail } from "@/components/ui/icons"
 import type { ApiError } from "@/lib/api"
@@ -20,7 +19,7 @@ import { registerSchema, type RegisterFormData } from "@/lib/validations/schemas
 import { sanitizeData } from "@/lib/sanitization"
 import { PasswordStrength } from "@/components/auth/password-strength"
 
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs"
 
 export function RegisterForm() {
   const router = useRouter()
@@ -42,7 +41,7 @@ export function RegisterForm() {
     setValue,
     watch,
     formState: { errors },
-  } = useForm<RegisterFormData>({
+  } = useForm<z.input<typeof registerSchema>, unknown, RegisterFormData>({
     resolver: zodResolver(registerSchema),
     defaultValues: {
       role: "author",
@@ -103,10 +102,10 @@ export function RegisterForm() {
         title: "Email Sent",
         description: "A new verification link has been sent to your email.",
       })
-    } catch (err: any) {
+    } catch (err: unknown) {
       toast({
         title: "Error",
-        description: err.message || "Failed to resend verification email.",
+        description: err instanceof Error ? err.message : "Failed to resend verification email.",
         variant: "destructive",
       })
     }
@@ -126,7 +125,7 @@ export function RegisterForm() {
         <div className="space-y-2">
           <h2 className="text-2xl font-bold tracking-tight">Registration Successful!</h2>
           <p className="text-gray-500">
-            We've sent a verification link to your email address.
+            We&apos;ve sent a verification link to your email address.
             Please check your inbox and click the link to verify your account.
           </p>
         </div>

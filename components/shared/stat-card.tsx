@@ -7,7 +7,7 @@
 
 import { ReactNode } from "react"
 
-interface StatCardProps {
+export interface StatCardProps {
     /** The large number/value */
     value: string | number
 

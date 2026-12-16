@@ -18,15 +18,16 @@ import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"
 import { ArrowLeft, BookOpen, Trash2 } from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
+import { use } from "react"
 
 type PageProps = {
-  params: {
+  params: Promise<{
     id: string
-  }
+  }>
 }
 
 export default function IssueArticlesPage({ params }: PageProps) {
-  const { id } = params
+  const { id } = use(params)
 
   return (
     <RequireRole roles={["super-admin", "editor"]}>
@@ -134,7 +135,7 @@ function IssueArticles({ issueSlug }: IssueArticlesProps) {
 
           {articles.length > 0 && (
             <div className="space-y-3">
-              {articles.map((article: any) => (
+              {articles.map((article) => (
                 <div
                   key={article.id}
                   className="border border-border rounded p-4 flex flex-col gap-2 md:flex-row md:items-center md:justify-between"

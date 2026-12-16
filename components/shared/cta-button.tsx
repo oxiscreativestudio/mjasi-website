@@ -9,7 +9,7 @@ import Link from "next/link"
 import { ReactNode } from "react"
 import { ChevronRight } from "@/components/ui/icons"
 
-interface CTAButtonProps {
+export interface CTAButtonProps {
     /** Button label text */
     label: string
 

@@ -10,7 +10,7 @@ import { ReactNode } from "react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { ChevronRight } from "@/components/ui/icons"
 
-interface FeatureCardProps {
+export interface FeatureCardProps {
     /** Icon component */
     icon: ReactNode
 

@@ -45,7 +45,7 @@ function ReviewDetails({ reviewId }: { reviewId: string }) {
     )
   }
 
-  const formatDate = (value?: string) => {
+  const formatDate = (value?: string | null) => {
     if (!value) return "—"
     return new Date(value).toLocaleDateString("en-US", {
       year: "numeric",

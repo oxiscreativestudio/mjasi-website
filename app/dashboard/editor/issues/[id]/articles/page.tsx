@@ -131,7 +131,7 @@ function IssueArticles({ issueSlug }: IssueArticlesProps) {
     const articles = issue.articles ?? []
 
     // Filter manuscripts to exclude ones already in the issue
-    const existingIds = articles.map((a: any) => a.id)
+    const existingIds = articles.map((article) => article.id)
     const availableManuscripts = manuscripts?.data?.filter((m) => !existingIds.includes(m.id)) || []
 
     return (
@@ -182,7 +182,7 @@ function IssueArticles({ issueSlug }: IssueArticlesProps) {
 
                             {articles.length > 0 && (
                                 <div className="space-y-3">
-                                    {articles.map((article: any) => (
+                                    {articles.map((article) => (
                                         <div
                                             key={article.id}
                                             className="border rounded-none p-4 flex flex-col gap-2 md:flex-row md:items-center md:justify-between hover:bg-gray-50 transition-colors"

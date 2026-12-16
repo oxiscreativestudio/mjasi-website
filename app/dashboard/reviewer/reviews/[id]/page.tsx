@@ -165,7 +165,7 @@ export default function ReviewDetailPage({ params }: { params: Promise<{ id: str
       setError("Please select a recommendation")
       return
     }
-    if (newAttachments.length === 0 && (!review.attachments || review.attachments.length === 0)) {
+    if (newAttachments.length === 0 && (!review?.attachments || review.attachments.length === 0)) {
       setError("Please upload at least one attachment before submitting your review.")
       return
     }

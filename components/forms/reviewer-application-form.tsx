@@ -71,7 +71,8 @@ const reviewerApplicationSchema = z.object({
     ethics_confirm: z.boolean().default(false).refine(val => val === true, "You must agree to the ethics statement")
 })
 
-type ReviewerApplicationFormData = z.infer<typeof reviewerApplicationSchema>
+type ReviewerApplicationFormInput = z.input<typeof reviewerApplicationSchema>
+type ReviewerApplicationFormData = z.output<typeof reviewerApplicationSchema>
 
 interface ReviewerApplicationFormProps {
     onSuccess?: () => void
@@ -91,7 +92,7 @@ export function ReviewerApplicationForm({ onSuccess }: ReviewerApplicationFormPr
         setValue,
         watch,
         reset
-    } = useForm<ReviewerApplicationFormData>({
+    } = useForm<ReviewerApplicationFormInput, unknown, ReviewerApplicationFormData>({
         resolver: zodResolver(reviewerApplicationSchema),
         defaultValues: {
             publication_count: 0,
@@ -125,6 +126,7 @@ export function ReviewerApplicationForm({ onSuccess }: ReviewerApplicationFormPr
 
             const payload: SubmitReviewerApplicationPayload = {
                 ...data,
+                year_awarded: String(data.year_awarded),
                 // Split comma-separated string into array
                 secondary_research_areas: data.secondary_research_areas
                     ? data.secondary_research_areas.split(",").map(s => s.trim()).filter(Boolean)
@@ -141,9 +143,12 @@ export function ReviewerApplicationForm({ onSuccess }: ReviewerApplicationFormPr
             if (onSuccess) {
                 onSuccess()
             }
-        } catch (error: any) {
+        } catch (error: unknown) {
             console.error("Submission error:", error)
-            setSubmitError(error?.message || "Failed to submit application. Please check your inputs and try again.")
+            const message = error && typeof error === "object" && "message" in error && typeof error.message === "string"
+                ? error.message
+                : "Failed to submit application. Please check your inputs and try again."
+            setSubmitError(message)
         }
     }
 
@@ -175,7 +180,7 @@ export function ReviewerApplicationForm({ onSuccess }: ReviewerApplicationFormPr
                                 </li>
                                 <li className="flex items-start gap-2">
                                     <span className="font-bold text-mubas-process-blue">3.</span>
-                                    <span>If approved, you'll receive a secure activation link to set up your account</span>
+                                    <span>If approved, you&apos;ll receive a secure activation link to set up your account</span>
                                 </li>
                             </ol>
                         </div>

@@ -1,7 +1,4 @@
 import { cn } from "@/lib/utils"
-import type { ManuscriptStatus, IssueStatus, ReviewDecision } from "@/lib/types"
-
-type StatusType = ManuscriptStatus | IssueStatus | ReviewDecision | "pending" | "submitted" | "invited" | "in_progress" | "overdue" | "declined" | "cancelled"
 
 const statusStyles: Record<string, string> = {
   submitted: "bg-blue-100 text-mubas-dark-blue border-mubas-process-blue",
@@ -44,7 +41,7 @@ const statusLabels: Record<string, string> = {
 }
 
 interface StatusBadgeProps {
-  status: StatusType
+  status: string
   className?: string
 }
 

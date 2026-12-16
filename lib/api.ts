@@ -1,5 +1,6 @@
 // API client configuration and utilities
-export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000/api"
+export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ||
+  (process.env.NODE_ENV === "development" ? "http://127.0.0.1:8000/api" : "")
 
 export interface ApiError {
   message: string
@@ -18,6 +19,14 @@ export class ApiClient {
     if (typeof window !== "undefined") {
       this.token = localStorage.getItem("auth_token")
     }
+  }
+
+  private getApiBaseUrl(): string {
+    if (!API_BASE_URL) {
+      throw new Error("NEXT_PUBLIC_API_URL must be configured outside development.")
+    }
+
+    return API_BASE_URL
   }
 
   static getInstance(): ApiClient {
@@ -72,7 +81,7 @@ export class ApiClient {
       // ignore localStorage access errors
     }
 
-    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+    const response = await fetch(`${this.getApiBaseUrl()}${endpoint}`, {
       ...options,
       headers,
     })
@@ -133,7 +142,7 @@ export class ApiClient {
       (headers as Record<string, string>)["Authorization"] = `Bearer ${this.token}`
     }
 
-    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+    const response = await fetch(`${this.getApiBaseUrl()}${endpoint}`, {
       method: "GET",
       headers,
     })

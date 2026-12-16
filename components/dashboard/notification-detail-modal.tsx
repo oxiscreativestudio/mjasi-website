@@ -52,7 +52,7 @@ export function NotificationDetailModal({
     // Handle review-assignment notifications from the new backend payload shape
     const isReviewAssignment = isReviewAssignmentNotification(notification)
 
-    const getStatusColor = (status: string) => {
+    const getStatusColor = (status?: string) => {
         switch (status?.toLowerCase()) {
             case 'invited':
                 return 'bg-amber-100 text-amber-800 border-amber-200'

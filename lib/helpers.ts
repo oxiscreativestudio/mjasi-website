@@ -8,8 +8,12 @@
  * Format date string to readable format
  * @example formatDate("2025-11-20") => "Nov 20, 2025"
  */
-export function formatDate(dateString: string): string {
+export function formatDate(dateString: string | null | undefined): string {
+    if (!dateString) return "N/A"
+
     const date = new Date(dateString)
+    if (Number.isNaN(date.getTime())) return "N/A"
+
     return date.toLocaleDateString("en-US", {
         year: "numeric",
         month: "short",
@@ -137,7 +141,7 @@ export function generatePageNumbers(
 
     const half = Math.floor(maxVisible / 2)
     let start = Math.max(1, currentPage - half)
-    let end = Math.min(totalPages, start + maxVisible - 1)
+    const end = Math.min(totalPages, start + maxVisible - 1)
 
     if (end - start + 1 < maxVisible) {
         start = Math.max(1, end - maxVisible + 1)
@@ -171,14 +175,13 @@ export function mergeClasses(...classes: (string | undefined | false)[]): string
  * Format authors source (string or array of objects) to a single string
  * @example formatAuthors([{name: "John Doe"}, {name: "Jane Smith"}]) => "John Doe, Jane Smith"
  */
-export function formatAuthors(authors: any): string {
-    if (!authors) return ""
+export function formatAuthors(authors: unknown): string {
     if (typeof authors === 'string') return authors
     if (Array.isArray(authors)) {
         return authors
-            .map(a => {
-                if (typeof a === 'string') return a
-                if (a && typeof a === 'object') return a.name || ""
+            .map((author: unknown) => {
+                if (typeof author === 'string') return author
+                if (author && typeof author === 'object' && "name" in author && typeof author.name === "string") return author.name
                 return ""
             })
             .filter(Boolean)

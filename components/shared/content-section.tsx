@@ -10,7 +10,7 @@ import { ReactNode } from "react"
 import { CONTAINER_CLASSES } from "@/lib/constants"
 import { BORDER_CLASSES } from "@/lib/styles"
 
-interface ContentSectionProps {
+export interface ContentSectionProps {
     /** Section content */
     children: ReactNode
 

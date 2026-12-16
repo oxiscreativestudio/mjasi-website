@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { StatusBadge } from "@/components/status-badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { Button } from "@/components/ui/button"
-import { FileText, Clock, CheckCircle, Send, ArrowRight, Plus, FileInput } from "@/components/ui/icons"
+import { FileText, Clock, CheckCircle, ArrowRight, Plus, FileInput } from "@/components/ui/icons"
 import Link from "next/link"
 
 export default function AuthorDashboardPage() {
@@ -143,11 +143,11 @@ function AuthorDashboardContent() {
                       {manuscript.title}
                     </p>
                     <p className="text-sm text-gray-600 mt-1">
-                      Submitted: {new Date(manuscript.created_at).toLocaleDateString('en-US', {
+                      Submitted: {manuscript.created_at ? new Date(manuscript.created_at).toLocaleDateString('en-US', {
                         year: 'numeric',
                         month: 'short',
                         day: 'numeric'
-                      })}
+                      }) : "N/A"}
                     </p>
                   </div>
                   <div className="ml-4 flex-shrink-0">

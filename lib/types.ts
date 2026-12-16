@@ -2,7 +2,7 @@
 
 // ---------- Core user / roles ----------
 
-export type UserRole = "author" | "reviewer" | "super-admin" | "chief_editor" | "associate_editor" | "managing_editor" | "managing_director"
+export type UserRole = "author" | "reviewer" | "editor" | "super-admin" | "chief_editor" | "associate_editor" | "managing_editor" | "managing_director"
 
 export interface Category {
   id: number
@@ -14,7 +14,7 @@ export interface User {
   id: number
   name: string
   email: string
-  roles: UserRole[]
+  roles: string[]
   status?: string
   is_active?: boolean
   deactivation_reason?: string | null
@@ -73,9 +73,10 @@ export interface Issue {
   publication_date?: string
   scheduled_release_date?: string
   status: IssueStatus | string
-  is_special_issue?: boolean
-  is_visible?: boolean
+  is_special_issue?: boolean | number
+  is_visible?: boolean | number
   article_count?: number
+  articles_count?: number
   download_count?: number
   view_count?: number
   accepted_articles?: number
@@ -241,9 +242,6 @@ export type ManuscriptIssueRef = Pick<
   "id" | "title" | "slug" | "status" | "year" | "volume" | "number"
 >
 
-// Forward declaration so we can use Review in Manuscript
-export type Review = Record<string, unknown>
-
 // Shape matching ManuscriptResource
 export interface Manuscript {
   // DB-ish fields (some may not always be present in resources)
@@ -293,7 +291,7 @@ export interface Manuscript {
 }
 
 // Small manuscript slice used inside ReviewResource
-export type ReviewManuscriptRef = Pick<Manuscript, "id" | "title" | "status" | "assigned_editor_id" | "author" | "abstract" | "keywords" | "category" | "manuscript_type">
+export type ReviewManuscriptRef = Pick<Manuscript, "id" | "title" | "status" | "assigned_editor_id" | "author" | "abstract" | "keywords" | "category" | "manuscript_type" | "file_name">
 
 export type ReviewStatus = "invited" | "pending" | "in_progress" | "submitted" | "declined" | "cancelled" | "overdue"
 
@@ -371,6 +369,8 @@ export interface PaginatedResponse<T> {
     last_page: number
     per_page: number
     total: number
+    from?: number | null
+    to?: number | null
   }
 }
 

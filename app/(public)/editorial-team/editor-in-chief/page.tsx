@@ -1,6 +1,6 @@
 "use client"
 
-import { useBoardMembers } from "@/hooks/use-api"
+import { useUsers } from "@/hooks/use-api"
 import { Skeleton } from "@/components/ui/skeleton"
 import { Mail, BookOpen, Award, MapPin, User, Globe } from "@/components/ui/icons"
 import Image from "next/image"
@@ -15,10 +15,9 @@ import { API_BASE_URL } from "@/lib/api"
  * @description Standardized and simplified leadership profile for the Editor-in-Chief.
  */
 export default function EditorInChiefPage() {
-    const { data: boardMembers, isLoading, error } = useBoardMembers()
+    const { data: users, isLoading, error } = useUsers({ role: "chief_editor" })
 
-    // Find the chief editor from dynamic board members list
-    const chiefEditor = boardMembers?.find((m) => rolesIncludeRole(m.roles, "chief_editor"))
+    const chiefEditor = users?.data.find((user) => rolesIncludeRole(user.roles, "chief_editor"))
 
     if (isLoading) {
         return (

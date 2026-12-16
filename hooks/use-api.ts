@@ -138,18 +138,14 @@ export function useIssues(params?: {
   return useSWR<PaginatedResponse<Issue>>(`/issues${query}`, fetcher)
 }
 
-type IssueResponse = { data: Issue }
-
 export function useIssue(slugOrId?: string | number) {
-  const { data, error, isLoading } = useSWR<IssueResponse>(
+  const { data, error, isLoading } = useSWR<Issue | { data: Issue }>(
     slugOrId ? `/issues/${slugOrId}` : null,
     fetcher
   )
 
   // Handle both { data: Issue } (Resource) and Issue (Direct) responses
-  const issueData: Issue | null = data && typeof data === "object" && "data" in data
-    ? ((data as IssueResponse).data ?? null)
-    : ((data as Issue | null) ?? null)
+  const issueData = data && "data" in data ? data.data : data
 
   return {
     issue: issueData ?? null,
@@ -598,20 +594,27 @@ export function useSubmitReview(reviewId: number | string) {
     `/reviews/${reviewId}`,
     async (
       url: string,
-      { arg }: { arg: { comments_to_author: string; comments_to_editor?: string; recommendation: string; scores?: Record<string, number>; attachments?: File[] } }
+      {
+        arg,
+      }: {
+        arg:
+          | { comments_to_author: string; comments_to_editor?: string; recommendation: string; scores?: Record<string, number>; attachments?: File[] }
+          | { decision: string; comments: string }
+      }
     ) => {
       const formData = new FormData()
       formData.append("_method", "PUT") // method spoofing for Laravel if needed, though usually SWRMutation PUT works. Laravel sometimes needs POST + _method=PUT for FormData.
 
-      formData.append("comments_to_author", arg.comments_to_author)
-      formData.append("recommendation", arg.recommendation)
+      const isDecisionUpdate = "decision" in arg
+      formData.append("comments_to_author", isDecisionUpdate ? arg.comments : arg.comments_to_author)
+      formData.append("recommendation", isDecisionUpdate ? arg.decision : arg.recommendation)
 
-      if (arg.comments_to_editor) {
+      if (!isDecisionUpdate && arg.comments_to_editor) {
         formData.append("comments_to_editor", arg.comments_to_editor)
       }
 
-      if (arg.scores) {
-        Object.entries(arg.scores).forEach(([key, value], index) => {
+      if (!isDecisionUpdate && arg.scores) {
+        Object.entries(arg.scores).forEach(([key, value]) => {
           // Laravel validation: scores.* => numeric
           // We'll send as array of values if keys aren't important, OR as object
           // The request rules say: 'scores' => ['sometimes', 'nullable', 'array']
@@ -621,7 +624,7 @@ export function useSubmitReview(reviewId: number | string) {
         })
       }
 
-      if (arg.attachments && arg.attachments.length > 0) {
+      if (!isDecisionUpdate && arg.attachments && arg.attachments.length > 0) {
         arg.attachments.forEach((file) => {
           formData.append("attachment_files[]", file)
         })
@@ -705,7 +708,7 @@ export function useUpdateIssue(id: number | string) {
   // PUT api/issues/{id}
   return useSWRMutation(
     `/issues/${id}`,
-    async (url: string, { arg }: { arg: FormData }) =>
+    async (url: string, { arg }: { arg: FormData | { status: string } }) =>
       api.put<Issue>(url, arg)
   )
 }
@@ -976,11 +979,13 @@ export function useDeleteArticle() {
 // Convenience aliases for your existing naming
 // -----------------------------------------------------------------------------
 
-/**
- * Old name: useAddArticleToIssue
- * You can either replace usages with useCreateArticle, or re-export like this.
- */
-export const useAddArticleToIssue = useCreateArticle
+export function useAddArticleToIssue() {
+  return useSWRMutation(
+    "/issues",
+    async (_url: string, { arg }: { arg: { issue_id: number; manuscript_id: number } }) =>
+      api.post<Article>(`/issues/${arg.issue_id}/articles`, { manuscript_id: arg.manuscript_id })
+  )
+}
 
 /**
  * Old name: useRemoveArticleFromIssue

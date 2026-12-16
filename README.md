@@ -46,7 +46,7 @@ A comprehensive journal publishing platform for the **Malawi Journal of Applied 
    Create a `.env.local` file in the project root.
    
    The following variables are available:
-   - `NEXT_PUBLIC_API_URL`: The base URL for the MJASI backend API (defaults to `http://127.0.0.1:8000/api` for local development). Configure this with the deployed MJASI API URL before production.
+   - `NEXT_PUBLIC_API_URL`: The base URL for the MJASI backend API (defaults to `http://127.0.0.1:8000/api` in development and must be configured in production).
    - `NEXT_PUBLIC_CONTACT_EMAIL_GENERAL`: Primary contact email.
    - `NEXT_PUBLIC_CONTACT_EMAIL_EDITORIAL`: Email for editorial enquiries.
    - `NEXT_PUBLIC_CONTACT_EMAIL_SUPPORT`: Technical support email.
