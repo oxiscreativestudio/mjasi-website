@@ -2,13 +2,13 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import { Unlock } from "lucide-react"
+import { Unlock } from "@/components/ui/icons"
 import type { Article } from "@/lib/types"
 import { cn } from "@/lib/utils"
 
 interface PublicArticleCardProps {
   article: Article
-  variant?: "list" | "grid"
+  variant?: "list" | "grid" | "catalog"
   onDownload?: (article: Article) => void
 }
 
@@ -19,7 +19,8 @@ export function PublicArticleCard({ article, variant = "list", onDownload }: Pub
       ? article.authors
       : article.author?.name || "MJASI Author"
 
-  const isGrid = variant === "grid"
+  const isGrid = variant === "grid" || variant === "catalog"
+  const isCatalog = variant === "catalog"
   const pdfUrl = article.pdf_url || article.pdf_path
   const pageCount = article.page_start != null
     && article.page_end != null
@@ -30,8 +31,12 @@ export function PublicArticleCard({ article, variant = "list", onDownload }: Pub
 
   return (
     <article className={cn(
-      "group flex flex-col border-t border-[#cbd0d9] pt-6",
-      isGrid ? "min-h-[360px] pb-6" : "pb-7"
+      "group flex flex-col",
+      isCatalog
+        ? "h-full min-h-[340px] rounded-md"
+        : "border-t border-[#cbd0d9] pt-6",
+      isGrid && !isCatalog && "min-h-[360px] pb-6",
+      !isGrid && "pb-7"
     )}>
       <div className="mb-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2">
@@ -54,9 +59,9 @@ export function PublicArticleCard({ article, variant = "list", onDownload }: Pub
               type="button"
               onClick={() => onDownload(article)}
               aria-label={`Download PDF: ${article.title}`}
-              className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#e6eef9] text-mubas-process-blue transition-colors hover:bg-mubas-process-blue hover:text-white"
+              className="flex items-center justify-center"
             >
-              <Image src="/brand-icons/download-pdf-icon.svg" alt="" width={24} height={30} />
+              <Image src="/brand-icons/download-pdf-icon.svg" alt="" width={20} height={26} />
             </button>
           ) : pdfUrl ? (
             <a
@@ -75,13 +80,14 @@ export function PublicArticleCard({ article, variant = "list", onDownload }: Pub
       <div className={cn("flex flex-1 flex-col", isGrid && "h-full")}>
         <Link href={`/articles/${article.slug}`} className="group/title">
           <h3 className={cn(
-            "font-semibold leading-[1.65] text-black transition-colors group-hover/title:text-mubas-process-blue",
-            isGrid ? "text-base leading-[1.4]" : "text-base sm:leading-[1.65]"
+            "font-semibold leading-[1.65] transition-colors group-hover/title:text-mubas-process-blue",
+            isCatalog ? "text-mubas-dark-blue" : "text-black",
+            isCatalog ? "line-clamp-3 text-base leading-[1.4]" : isGrid ? "text-base leading-[1.4]" : "text-base sm:leading-[1.65]"
           )}>
             {article.title}
           </h3>
         </Link>
-        <p className="mt-2 text-sm leading-7 text-[#53627b] sm:text-sm">{authors}</p>
+        <p className={cn("mt-2 text-sm leading-7 text-[#53627b] sm:text-sm", isCatalog && "line-clamp-2")}>{authors}</p>
         {article.abstract && (
           <p className={cn(
             "mt-2 line-clamp-3 text-sm leading-[125%] text-slate-800",
@@ -91,7 +97,7 @@ export function PublicArticleCard({ article, variant = "list", onDownload }: Pub
           </p>
         )}
 
-        <div className={cn("mt-auto pt-5", isGrid && "pt-0")}>
+        <div className={cn("mt-auto pt-5", isGrid && !isCatalog && "pt-0")}>
           {article.categories?.[0] && (
             <Link
               href={`/search?category=${encodeURIComponent(article.categories[0].slug)}`}

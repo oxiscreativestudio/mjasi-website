@@ -6,7 +6,7 @@ import { useNews } from "@/hooks/use-api"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
-import { ArrowRight, Calendar, User } from "lucide-react"
+import { ArrowRight, Calendar, User } from "@/components/ui/icons"
 
 export function FeaturedNewsSection() {
     const { data, isLoading } = useNews({ status: 'published', per_page: 5 })

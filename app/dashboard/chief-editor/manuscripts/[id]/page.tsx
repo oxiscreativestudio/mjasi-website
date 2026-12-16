@@ -31,7 +31,7 @@ import {
     XCircle,
     Trash2,
     Loader2
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { StatusBadge } from "@/components/status-badge"
 import { Badge } from "@/components/ui/badge"
 import { formatAuthors } from "@/lib/helpers"

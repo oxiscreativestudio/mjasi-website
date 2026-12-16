@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { ShieldCheck, Eye, Scale, AlertOctagon, Info, FileText, Lock, Users } from "lucide-react"
+import { ShieldCheck, Eye, Scale, AlertOctagon, Info, FileText, Lock, Users } from "@/components/ui/icons"
 
 export const metadata: Metadata = {
     title: "Ethics & Confidentiality - Reviewers - MJASI",

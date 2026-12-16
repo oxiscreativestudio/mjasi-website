@@ -15,7 +15,7 @@ import {
     Bell,
     CheckCircle,
     AlertCircle
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { StatusBadge } from "@/components/status-badge"

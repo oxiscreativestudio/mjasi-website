@@ -4,7 +4,7 @@ import Link from "next/link"
 import { RequireRole } from "@/components/require-role"
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { ArrowLeft, BookOpen } from "lucide-react"
+import { ArrowLeft, BookOpen } from "@/components/ui/icons"
 import { IssueForm } from "@/components/forms/issue-form"
 
 export default function NewIssuePage() {

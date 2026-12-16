@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { useManuscript } from "@/hooks/use-api"
-import { ArrowLeft, Edit, UserCheck, PlusCircle, ChevronRight } from "lucide-react"
+import { ArrowLeft, Edit, UserCheck, PlusCircle, ChevronRight } from "@/components/ui/icons"
 
 export default function AdminManuscriptReviewsPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params)

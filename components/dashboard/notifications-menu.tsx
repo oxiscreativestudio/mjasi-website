@@ -8,7 +8,7 @@ import {
     PopoverTrigger,
 } from "@/components/ui/popover"
 import { Button } from "@/components/ui/button"
-import { Bell, Info, AlertTriangle, CheckCircle, XCircle } from "lucide-react"
+import { Bell, Info, AlertTriangle, CheckCircle, XCircle } from "@/components/ui/icons"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import Link from "next/link"
 import { cn } from "@/lib/utils"

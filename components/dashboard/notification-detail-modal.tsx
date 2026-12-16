@@ -19,7 +19,7 @@ import {
     CheckCircle,
     Trash2,
     ExternalLink,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { format } from "date-fns"
 import { cn } from "@/lib/utils"

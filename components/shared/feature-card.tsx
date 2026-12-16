@@ -8,7 +8,7 @@
 import Link from "next/link"
 import { ReactNode } from "react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { ChevronRight } from "lucide-react"
+import { ChevronRight } from "@/components/ui/icons"
 
 interface FeatureCardProps {
     /** Icon component */

@@ -11,7 +11,7 @@ import {
     FileEdit,
     BellRing,
     Lightbulb
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 const sections = [
     {

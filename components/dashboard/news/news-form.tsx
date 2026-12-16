@@ -11,7 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useCreateNews, useUpdateNews, useUploadNewsImage } from "@/hooks/use-api"
 import { useToast } from "@/hooks/use-toast"
 import type { NewsItem, NewsType } from "@/lib/types"
-import { Loader2, Upload, X, ImageIcon } from "lucide-react"
+import { Loader2, Upload, X, ImageIcon } from "@/components/ui/icons"
 import Image from "next/image"
 
 interface NewsFormProps {

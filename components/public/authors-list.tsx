@@ -5,7 +5,7 @@ import { useAuthors } from "@/hooks/use-api"
 import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
-import { Search, Users } from "lucide-react"
+import { Search, Users } from "@/components/ui/icons"
 import { AuthorCard } from "@/components/public/author-card"
 
 export function AuthorsList() {

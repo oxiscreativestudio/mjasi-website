@@ -10,7 +10,7 @@ import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { StatusBadge } from "@/components/status-badge"
 import { Button } from "@/components/ui/button"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { ClipboardList, FileText, ArrowLeft, Search, Filter, Calendar, TrendingUp } from "lucide-react"
+import { ClipboardList, FileText, ArrowLeft, Search, Filter, Calendar, TrendingUp } from "@/components/ui/icons"
 import Link from "next/link"
 
 export default function ReviewerReviewsPage() {

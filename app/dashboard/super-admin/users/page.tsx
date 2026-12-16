@@ -51,7 +51,7 @@ import {
   Edit,
   ShieldCheck,
   Trash2,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { useToast } from "@/hooks/use-toast"
 
 const roleOptions = [

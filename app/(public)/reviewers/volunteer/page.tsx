@@ -15,7 +15,7 @@ import {
     AlertCircle,
     ArrowLeft,
     Shield
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 export default function VolunteerPage() {
     const [showApplicationForm, setShowApplicationForm] = useState(false)

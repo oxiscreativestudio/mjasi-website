@@ -11,7 +11,7 @@ import {
   AlertCircle,
   User,
   Calendar,
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 import { RequireRole } from "@/components/require-role"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"

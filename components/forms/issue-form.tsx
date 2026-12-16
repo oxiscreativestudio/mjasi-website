@@ -16,7 +16,7 @@ import {
 } from "@/components/ui/select"
 import { Switch } from "@/components/ui/switch"
 import { Alert, AlertDescription } from "@/components/ui/alert"
-import { Loader2, AlertCircle, Calendar, Upload, X } from "lucide-react"
+import { Loader2, AlertCircle, Calendar, Upload, X } from "@/components/ui/icons"
 import { Checkbox } from "@/components/ui/checkbox"
 import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"

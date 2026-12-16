@@ -4,12 +4,12 @@ import React from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { cn } from "@/lib/utils"
-import { LucideIcon } from "lucide-react"
+import type { HugeIconComponent } from "@/components/ui/icons"
 
 interface SidebarItem {
     label: string
     href: string
-    icon: LucideIcon
+    icon: HugeIconComponent
 }
 
 interface UserGuideSidebarProps {

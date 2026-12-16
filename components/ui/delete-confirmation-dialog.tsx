@@ -11,7 +11,7 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
 } from "@/components/ui/alert-dialog"
-import { AlertTriangle, Loader2 } from "lucide-react"
+import { AlertTriangle, Loader2 } from "@/components/ui/icons"
 import { toast } from "sonner"
 
 interface DeleteConfirmationDialogProps {

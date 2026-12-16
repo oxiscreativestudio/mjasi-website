@@ -19,7 +19,7 @@ import {
   FileUp,
   ChevronDown,
   Info
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { FormField } from "./form-field"
 
 import { useSubmitManuscript, useAuthors } from "@/hooks/use-api"

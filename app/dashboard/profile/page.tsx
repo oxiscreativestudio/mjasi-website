@@ -34,7 +34,7 @@ import {
     Eye,
     EyeOff,
     Trash2,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { RoleSwitcher } from '@/components/dashboard/role-switcher'
 import { mutate } from "swr"
 import { JOURNAL_CATEGORIES } from "@/lib/constants"

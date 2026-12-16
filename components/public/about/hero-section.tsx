@@ -6,7 +6,7 @@
  */
 
 import { HeroSection } from "@/components/shared"
-import { BookOpen } from "lucide-react"
+import { BookOpen } from "@/components/ui/icons"
 import { MUBAS_COLORS } from "@/lib/constants"
 
 export function AboutHeroSection() {

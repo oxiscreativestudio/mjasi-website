@@ -3,7 +3,7 @@
 import { useNewsItem, useDownloadNewsCover } from "@/hooks/use-api"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { Button } from "@/components/ui/button"
-import { ArrowLeft, Calendar, User, Download, Share2 } from "lucide-react"
+import { ArrowLeft, Calendar, User, Download, Share2 } from "@/components/ui/icons"
 import Link from "next/link"
 import { useParams } from "next/navigation"
 import { useToast } from "@/hooks/use-toast"

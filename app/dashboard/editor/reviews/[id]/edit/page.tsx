@@ -12,7 +12,7 @@ import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { useReview, useSubmitReview } from "@/hooks/use-api"
 import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"
-import { ArrowLeft } from "lucide-react"
+import { ArrowLeft } from "@/components/ui/icons"
 import type { ApiError } from "@/lib/api"
 
 const decisionOptions = [

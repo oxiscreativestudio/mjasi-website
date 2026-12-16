@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Bell, Calendar, User, Clock, ArrowRight, Megaphone, Newspaper, MoveRight } from "lucide-react"
+import { Bell, Calendar, User, Clock, ArrowRight, Megaphone, Newspaper, MoveRight } from "@/components/ui/icons"
 import clsx from "clsx"
 import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
@@ -33,7 +33,7 @@ export function AnnouncementCard({
     imageUrl
 }: AnnouncementCardProps) {
     return (
-        <div className="group relative overflow-hidden h-[450px] flex flex-col justify-end bg-mubas-dark-blue rounded-none">
+        <div className="group relative rounded-md overflow-hidden h-[380px] flex flex-col justify-end bg-mubas-dark-blue">
             {/* Background Image */}
             {imageUrl ? (
                 <Image
@@ -56,7 +56,7 @@ export function AnnouncementCard({
                     {/* Badge */}
                     {type && (
                         <div className="mb-3">
-                            <Badge variant="secondary" className={clsx("text-[11px] px-3 py-2 font-semibold uppercase tracking-widest rounded-none inline-flex items-center gap-2",
+                            <Badge variant="secondary" className={clsx("text-[11px] bg-nonefont-semibold rounded-full inline-flex items-center gap-1",
                                 (type === 'call_for_papers' || type === 'announcement') && "bg-mubas-process-blue text-white",
                                 (type === 'new_release' || type === 'news') && "bg-mubas-gold text-mubas-dark-blue",
                                 type === 'editorial' && "bg-white text-mubas-dark-blue"
@@ -75,7 +75,6 @@ export function AnnouncementCard({
 
                 <div className="space-y-3">
                     <div className="flex items-center gap-2 text-[10px] text-gray-300 font-bold uppercase tracking-widest">
-                        <Calendar className="h-3 w-3 text-mubas-gold" />
                         <span className="mt-1">{date}</span>
                         <span className="mx-1 opacity-30">|</span>
                         <Clock className="h-3 w-3 text-mubas-gold" />
@@ -83,12 +82,12 @@ export function AnnouncementCard({
                     </div>
 
                     <Link href={href}>
-                        <h3 className="text-2xl font-bold text-white leading-tight uppercase group-hover:text-gray-100 transition-colors line-clamp-2">
+                        <h3 className="text-xl font-semibold text-white leading-tight group-hover:text-gray-100 transition-colors line-clamp-2">
                             {title}
                         </h3>
                     </Link>
 
-                    <p className="text-gray-300 text-xs mt-2 line-clamp-2 font-medium">
+                    <p className="text-gray-300 text-sm mt-2 line-clamp-2 font-medium">
                         {excerpt}
                     </p>
 

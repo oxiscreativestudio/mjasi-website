@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Bell, Calendar } from "lucide-react"
+import { ArrowRight, Bell, Calendar } from "@/components/ui/icons"
 import { AnnouncementCard } from "./announcement-card"
 import { useNews } from "@/hooks/use-api"
 import { AnnouncementCardSkeleton } from "../skeletons"

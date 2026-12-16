@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import { SlidersHorizontal } from "lucide-react"
+import { SlidersHorizontal } from "@/components/ui/icons"
 import { useAuthors, usePublicArticles, usePublicIssues } from "@/hooks/use-api"
 
 export function HomepageHeroSection() {

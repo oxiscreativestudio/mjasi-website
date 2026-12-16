@@ -28,7 +28,7 @@ import {
     TrendingUp,
     Clock,
     ClipboardCheck
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { ConfirmDialog } from "@/components/ui/confirm-dialog"
 

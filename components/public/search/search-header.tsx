@@ -2,7 +2,7 @@
 
 import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Search } from "lucide-react"
+import { Search } from "@/components/ui/icons"
 
 interface SearchHeaderProps {
     searchQuery: string
@@ -52,7 +52,7 @@ export function SearchHeader({
                             Search In
                         </label>
                         <Select value={selectedField} onValueChange={onFieldChange}>
-                            <SelectTrigger>
+                            <SelectTrigger className="w-full">
                                 <SelectValue />
                             </SelectTrigger>
                             <SelectContent>
@@ -70,7 +70,7 @@ export function SearchHeader({
                             Sort By
                         </label>
                         <Select value={sortBy} onValueChange={onSortChange}>
-                            <SelectTrigger>
+                            <SelectTrigger className="w-full">
                                 <SelectValue />
                             </SelectTrigger>
                             <SelectContent>
@@ -87,7 +87,7 @@ export function SearchHeader({
                             Results Per Page
                         </label>
                         <Select value={resultsPerPage} onValueChange={onResultsPerPageChange}>
-                            <SelectTrigger>
+                            <SelectTrigger className="w-full">
                                 <SelectValue />
                             </SelectTrigger>
                             <SelectContent>

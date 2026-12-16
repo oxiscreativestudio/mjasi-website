@@ -4,11 +4,12 @@ import type React from "react"
 import { Suspense, useMemo, useState } from "react"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
-import { ChevronDown, Search } from "lucide-react"
+import { Search } from "@/components/ui/icons"
 import { useCategories, usePublicArticles, usePublicIssues } from "@/hooks/use-api"
 import { SearchFilters, type SearchFilterGroup } from "@/components/public/search/search-filters"
 import { SearchResults, type SearchResult } from "@/components/public/search/search-results"
 import type { Article } from "@/lib/types"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
 function SearchPageContent() {
   const searchParams = useSearchParams()
@@ -233,25 +234,25 @@ function SearchPageContent() {
             </h1>
 
             <form onSubmit={submitSearch} className="grid gap-2 sm:grid-cols-[155px_minmax(0,1fr)_38px]">
-              <label className="relative">
-                <span className="sr-only">Search field</span>
-                <select
-                  value={selectedField}
-                  onChange={(event) => {
-                    setSelectedField(event.target.value)
+              <Select
+                value={selectedField}
+                onValueChange={(value) => {
+                    setSelectedField(value)
                     setPage(1)
                   }}
-                  className="h-10 w-full appearance-none bg-mubas-neutral px-3 pr-8 text-xs text-mubas-dark-blue outline-none focus:ring-2 focus:ring-mubas-process-blue"
-                >
-                  <option value="all">All Fields</option>
-                  <option value="title">Title</option>
-                  <option value="abstract">Abstract</option>
-                  <option value="author">Author</option>
-                  <option value="subject">Subject</option>
-                  <option value="keywords">Keywords</option>
-                </select>
-                <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2" />
-              </label>
+              >
+                <SelectTrigger aria-label="Search field" className="h-10 w-full rounded-sm bg-mubas-neutral px-3 text-xs text-mubas-dark-blue">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="all">All Fields</SelectItem>
+                  <SelectItem value="title">Title</SelectItem>
+                  <SelectItem value="abstract">Abstract</SelectItem>
+                  <SelectItem value="author">Author</SelectItem>
+                  <SelectItem value="subject">Subject</SelectItem>
+                  <SelectItem value="keywords">Keywords</SelectItem>
+                </SelectContent>
+              </Select>
               <label className="min-w-0">
                 <span className="sr-only">Search by title, keyword, or subject</span>
                 <input
@@ -313,32 +314,38 @@ function SearchPageContent() {
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <label htmlFor="results-per-page">Results per page</label>
-                <select
-                  id="results-per-page"
+                <Select
                   value={resultsPerPage}
-                  onChange={(event) => {
-                    setResultsPerPage(event.target.value)
+                  onValueChange={(value) => {
+                    setResultsPerPage(value)
                     setPage(1)
                   }}
-                  className="h-8 bg-mubas-neutral px-2 text-xs outline-none focus:ring-2 focus:ring-mubas-process-blue"
                 >
-                  <option value="10">10</option>
-                  <option value="25">25</option>
-                  <option value="50">50</option>
-                  <option value="100">100</option>
-                </select>
+                  <SelectTrigger id="results-per-page" className="h-8 w-[68px] rounded-sm bg-mubas-neutral px-2 text-xs">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="10">10</SelectItem>
+                    <SelectItem value="25">25</SelectItem>
+                    <SelectItem value="50">50</SelectItem>
+                    <SelectItem value="100">100</SelectItem>
+                  </SelectContent>
+                </Select>
                 <label htmlFor="sort-results" className="sr-only">Sort results</label>
-                <select
-                  id="sort-results"
+                <Select
                   value={sortBy}
-                  onChange={(event) => setSortBy(event.target.value)}
-                  className="h-8 bg-mubas-neutral px-2 text-xs outline-none focus:ring-2 focus:ring-mubas-process-blue"
+                  onValueChange={setSortBy}
                 >
-                  <option value="relevance">Relevance</option>
-                  <option value="newest">Newest</option>
-                  <option value="oldest">Oldest</option>
-                  <option value="title">Title</option>
-                </select>
+                  <SelectTrigger id="sort-results" className="h-8 w-[120px] rounded-sm bg-mubas-neutral px-2 text-xs">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="relevance">Relevance</SelectItem>
+                    <SelectItem value="newest">Newest</SelectItem>
+                    <SelectItem value="oldest">Oldest</SelectItem>
+                    <SelectItem value="title">Title</SelectItem>
+                  </SelectContent>
+                </Select>
               </div>
             </div>
 

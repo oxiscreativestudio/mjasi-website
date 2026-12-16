@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { FileText, ArrowRight, BookOpen, AlertCircle } from "lucide-react"
+import { FileText, ArrowRight, BookOpen, AlertCircle } from "@/components/ui/icons"
 
 export function QuickActionsSection() {
     return (

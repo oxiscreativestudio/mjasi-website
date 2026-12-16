@@ -7,7 +7,6 @@ import { Metadata } from "next"
 import { AboutHeroSection } from "@/components/public/about/hero-section"
 import { MissionVisionSection } from "@/components/public/about/mission-vision-section"
 import { CoreValuesSection } from "@/components/public/about/core-values-section"
-import { AboutAndFundingSection } from "@/components/public/homepage/about"
 import { createPageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = createPageMetadata("About the Journal", "Learn about the Malawi Journal of Applied Sciences and Innovation (MJASI) at MUBAS.", "/about")
@@ -25,8 +24,6 @@ export default function AboutPage() {
                 {/* Core Values */}
                 <CoreValuesSection />
 
-                {/* About & Funding */}
-                <AboutAndFundingSection />
             </div>
         </main>
     )

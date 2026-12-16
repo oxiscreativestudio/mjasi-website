@@ -10,7 +10,7 @@ import {
     Shield,
     BookOpen,
     Info
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { UserGuideHeader } from "@/components/dashboard/user-guide/user-guide-header"
 
 const sidebarItems = [

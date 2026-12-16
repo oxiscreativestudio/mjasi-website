@@ -40,7 +40,7 @@ import {
   Save,
   Settings,
   Shield,
-} from 'lucide-react'
+} from '@/components/ui/icons'
 import { api } from '@/lib/api'
 
 type GeneralSettings = {

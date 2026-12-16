@@ -23,7 +23,7 @@ import {
   ChevronRight,
   FileCheck2,
   Tag,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
 
 export default function AdminManuscriptDetailsPage({ params }: { params: Promise<{ id: string }> }) {

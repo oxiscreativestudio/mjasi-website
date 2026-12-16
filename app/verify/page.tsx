@@ -4,7 +4,7 @@ import { Suspense, useEffect, useState } from "react"
 import { useRouter, useSearchParams } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { CheckCircle, XCircle, Loader2, ArrowRight } from "lucide-react"
+import { CheckCircle, XCircle, Loader2, ArrowRight } from "@/components/ui/icons"
 
 function VerifyContent() {
     const router = useRouter()

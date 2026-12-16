@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { ArrowRight, BookOpen, FileText, Scale, Users } from "lucide-react"
+import { ArrowRight, BookOpen, FileText, Scale, Users } from "@/components/ui/icons"
 import { HomepageHeroSection } from "@/components/public/homepage/hero-section"
 import { LatestArticles } from "@/components/public/latest-articles"
 import {

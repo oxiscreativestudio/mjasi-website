@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Alert, AlertDescription } from "@/components/ui/alert"
-import { Loader2, AlertCircle } from "lucide-react"
+import { Loader2, AlertCircle } from "@/components/ui/icons"
 import type { ApiError } from "@/lib/api"
 
 import { loginSchema, type LoginFormData } from "@/lib/validations/schemas"

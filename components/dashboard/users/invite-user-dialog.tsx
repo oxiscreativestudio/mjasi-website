@@ -31,7 +31,7 @@ import {
 } from "@/components/ui/select"
 import { useCreateUser } from "@/hooks/use-api"
 import { toast } from "sonner"
-import { Loader2 } from "lucide-react"
+import { Loader2 } from "@/components/ui/icons"
 
 import { User, UserRole } from "@/lib/types"
 

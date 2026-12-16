@@ -4,7 +4,7 @@ import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { MapPin, Mail, Phone } from "lucide-react"
+import { MapPin, Mail, Phone } from "@/components/ui/icons"
 import { HeroSection } from "@/components/shared"
 
 export default function ContactPage() {

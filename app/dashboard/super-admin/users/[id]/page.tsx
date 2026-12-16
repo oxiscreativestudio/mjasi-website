@@ -37,7 +37,7 @@ import {
 import { Textarea } from "@/components/ui/textarea"
 import { useToast } from "@/hooks/use-toast"
 import { useUser, useAdminDeleteUser, useAdminDeactivateUser, useAdminReactivateUser } from "@/hooks/use-api"
-import { ArrowLeft, Mail, User as UserIcon, Shield, Trash2, Edit, ShieldCheck, UserCheck, UserX } from "lucide-react"
+import { ArrowLeft, Mail, User as UserIcon, Shield, Trash2, Edit, ShieldCheck, UserCheck, UserX } from "@/components/ui/icons"
 import type { UserRole } from "@/lib/types"
 import { mutate } from "swr"
 

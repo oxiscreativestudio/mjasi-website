@@ -2,7 +2,7 @@
 
 import { useBoardMembers } from "@/hooks/use-api"
 import { Skeleton } from "@/components/ui/skeleton"
-import { Mail, BookOpen, Award, MapPin, User, Globe } from "lucide-react"
+import { Mail, BookOpen, Award, MapPin, User, Globe } from "@/components/ui/icons"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"

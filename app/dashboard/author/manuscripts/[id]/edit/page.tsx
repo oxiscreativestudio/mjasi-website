@@ -13,7 +13,7 @@ import {
   CardDescription,
 } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { ArrowLeft } from "lucide-react"
+import { ArrowLeft } from "@/components/ui/icons"
 
 import { useManuscript } from "@/hooks/use-api"
 import { ManuscriptEditForm } from "@/components/forms/manuscript-editor-form"

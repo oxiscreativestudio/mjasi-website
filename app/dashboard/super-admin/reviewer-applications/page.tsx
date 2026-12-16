@@ -31,7 +31,7 @@ import {
     Clock,
     Eye,
     FileText
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"

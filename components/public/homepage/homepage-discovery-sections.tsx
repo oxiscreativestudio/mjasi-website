@@ -10,7 +10,7 @@ import {
   GitBranch,
   Hexagon,
   Search,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
 import { useCategories, useNews, usePublicIssues } from "@/hooks/use-api"
 import { JOURNAL_CATEGORIES } from "@/lib/constants"

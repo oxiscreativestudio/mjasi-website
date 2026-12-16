@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ArrowLeft, FileText } from "lucide-react"
+import { ArrowLeft, FileText } from "@/components/ui/icons"
 
 import { RequireRole } from "@/components/require-role"
 import {

@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Bell, ArrowRight, Mail, ShieldCheck } from "lucide-react"
+import { Bell, ArrowRight, Mail, ShieldCheck } from "@/components/ui/icons"
 
 export function SubscribeCtaSection() {
     return (

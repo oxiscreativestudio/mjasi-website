@@ -9,7 +9,7 @@ import Link from "next/link"
 import { ContentSection } from "@/components/shared"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, FileText, CheckCircle2, Clock } from "lucide-react"
+import { ArrowRight, FileText, CheckCircle2, Clock } from "@/components/ui/icons"
 import { MUBAS_COLORS, PUBLIC_ROUTES } from "@/lib/constants"
 
 export function AuthorGuidelinesSection() {

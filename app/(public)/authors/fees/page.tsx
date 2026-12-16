@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { ShieldCheck, Info, Banknote, Globe, WalletMinimal } from "lucide-react"
+import { ShieldCheck, Info, Banknote, Globe, WalletMinimal } from "@/components/ui/icons"
 
 export const metadata: Metadata = {
     title: "Publication Fees - MJASI",

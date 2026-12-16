@@ -25,7 +25,7 @@ import { Button } from "@/components/ui/button"
 import { Checkbox } from "@/components/ui/checkbox"
 import { useUpdateUser, useAssignUserRoles } from "@/hooks/use-api"
 import { toast } from "sonner"
-import { Loader2 } from "lucide-react"
+import { Loader2 } from "@/components/ui/icons"
 import { User } from "@/lib/types"
 
 const editUserSchema = z.object({

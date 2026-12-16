@@ -10,7 +10,7 @@ import {
     FileText,
     Gavel,
     Lightbulb
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 const sections = [
     {

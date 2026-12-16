@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight } from "@/components/ui/icons"
 import { useBoardMembers } from "@/hooks/use-api"
 import { MemberCard } from "@/components/ui/member-card"
 import { boardMemberRoleLabel } from "@/lib/role-utils"

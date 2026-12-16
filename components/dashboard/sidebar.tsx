@@ -6,7 +6,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useAuth } from "@/contexts/auth-context"
 import { cn } from "@/lib/utils"
-import { BookOpen, FileText, Home, Users, ClipboardList, BookMarked, LayoutDashboard, UserPlus } from "lucide-react"
+import { BookOpen, FileText, Home, Users, ClipboardList, BookMarked, LayoutDashboard, UserPlus } from "@/components/ui/icons"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
 
 interface NavItem {

@@ -4,7 +4,7 @@ import { useIssue, usePublicArticles, useDownloadArticle } from "@/hooks/use-api
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
-import { ArrowLeft, Calendar, FileText, Download, Layers, Globe, Book, Hash, User } from "lucide-react"
+import { ArrowLeft, Calendar, FileText, Download, Layers, Globe, Book, Hash, User } from "@/components/ui/icons"
 import Link from "next/link"
 import { useToast } from "@/hooks/use-toast"
 import { Badge } from "@/components/ui/badge"

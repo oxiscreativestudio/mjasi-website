@@ -30,7 +30,7 @@ import {
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { useToast } from "@/hooks/use-toast"
 import { useUser, useAdminUpdateUser, useAdminDeleteUser } from "@/hooks/use-api"
-import { ArrowLeft, Loader2, AlertCircle, Trash2 } from "lucide-react"
+import { ArrowLeft, Loader2, AlertCircle, Trash2 } from "@/components/ui/icons"
 import { mutate } from "swr"
 import type { ApiError } from "@/lib/api"
 

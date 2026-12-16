@@ -1,7 +1,7 @@
 "use client"
 
 import React from "react"
-import { ArrowLeft, ArrowRight } from "lucide-react"
+import { ArrowLeft, ArrowRight } from "@/components/ui/icons"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 

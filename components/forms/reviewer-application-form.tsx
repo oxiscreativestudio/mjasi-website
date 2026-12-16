@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Alert, AlertDescription } from "@/components/ui/alert"
-import { CheckCircle2, AlertCircle, Upload, FileText, Loader2 } from "lucide-react"
+import { CheckCircle2, AlertCircle, Upload, FileText, Loader2 } from "@/components/ui/icons"
 import type { SubmitReviewerApplicationPayload } from "@/lib/types"
 import { Checkbox } from "@/components/ui/checkbox"
 

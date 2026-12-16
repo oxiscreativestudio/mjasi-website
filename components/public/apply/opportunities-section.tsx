@@ -4,7 +4,7 @@ import { ContentSection } from "@/components/shared"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { Users, Briefcase, GraduationCap, Star } from "lucide-react"
+import { Users, Briefcase, GraduationCap, Star } from "@/components/ui/icons"
 import { MUBAS_COLORS } from "@/lib/constants"
 import { GRID_CLASSES } from "@/lib/styles"
 

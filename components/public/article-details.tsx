@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ArrowLeft, Calendar, Download, Tag, BookOpen } from "lucide-react"
+import { ArrowLeft, Calendar, Download, Tag, BookOpen } from "@/components/ui/icons"
 import { useDownloadArticle, usePublicArticle } from "@/hooks/use-api"
 import { useToast } from "@/hooks/use-toast"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"

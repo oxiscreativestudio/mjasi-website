@@ -16,7 +16,7 @@ import {
     Newspaper,
     Plus,
     Trash2,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { mutate } from "swr"
 import Image from "next/image"

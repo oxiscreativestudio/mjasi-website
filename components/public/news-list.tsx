@@ -1,7 +1,7 @@
 "use client"
 
 import { useMemo, useState } from "react"
-import { Search, SlidersHorizontal, ArrowUpDown } from "lucide-react"
+import { Search, SlidersHorizontal, ArrowUpDown } from "@/components/ui/icons"
 import { useNews } from "@/hooks/use-api"
 import { Button } from "@/components/ui/button"
 import {
@@ -82,8 +82,8 @@ export function NewsList() {
 
     return (
         <div className="space-y-8">
-            <div className="flex flex-col gap-4 rounded-none border border-gray-200 bg-white p-4 shadow-sm md:flex-row md:items-center md:justify-between">
-                <div className="flex flex-1 items-center gap-3 rounded-none border border-gray-200 bg-gray-50 px-3 py-2">
+            <div className="flex flex-col gap-4 rounded-md border border-gray-200 bg-white p-4 md:flex-row md:items-center md:justify-between">
+                <div className="flex flex-1 items-center gap-3 rounded-sm border border-gray-200 bg-gray-50 px-3 py-2">
                     <Search className="h-4 w-4 text-gray-500" />
                     <input
                         value={search}
@@ -98,7 +98,7 @@ export function NewsList() {
                 </div>
 
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-                    <div className="flex items-center gap-2 rounded-none border border-gray-200 bg-gray-50 px-3 py-2">
+                    <div className="flex items-center gap-2">
                         <SlidersHorizontal className="h-4 w-4 text-gray-500" />
                         <Select
                             value={typeFilter}
@@ -107,7 +107,7 @@ export function NewsList() {
                                 setPage(1)
                             }}
                         >
-                            <SelectTrigger className="h-auto border-0 bg-transparent p-0 text-sm text-gray-700 shadow-none focus:ring-0">
+                            <SelectTrigger className="h-10 min-w-36 rounded-sm border-gray-200 bg-white px-3 text-sm text-gray-700 shadow-none">
                                 <SelectValue placeholder="All types" />
                             </SelectTrigger>
                             <SelectContent>
@@ -118,13 +118,13 @@ export function NewsList() {
                         </Select>
                     </div>
 
-                    <div className="flex items-center gap-2 rounded-none border border-gray-200 bg-gray-50 px-3 py-2">
+                    <div className="flex items-center gap-2">
                         <ArrowUpDown className="h-4 w-4 text-gray-500" />
                         <Select
                             value={sortBy}
                             onValueChange={(value) => setSortBy(value as (typeof SORT_OPTIONS)[number]["value"])}
                         >
-                            <SelectTrigger className="h-auto border-0 bg-transparent p-0 text-sm text-gray-700 shadow-none focus:ring-0">
+                            <SelectTrigger className="h-10 min-w-36 rounded-sm border-gray-200 bg-white px-3 text-sm text-gray-700 shadow-none">
                                 <SelectValue placeholder="Sort" />
                             </SelectTrigger>
                             <SelectContent>

@@ -2,7 +2,7 @@
 
 import { usePublicIssues } from "@/hooks/use-api"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
-import { Calendar, FileText } from "lucide-react"
+import { Calendar, FileText } from "@/components/ui/icons"
 import Link from "next/link"
 
 export function LatestIssues() {

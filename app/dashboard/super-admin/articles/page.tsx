@@ -49,7 +49,7 @@ import {
     Trash2,
     FilePenLine,
     Filter
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
 
 export default function AdminArticlesPage() {

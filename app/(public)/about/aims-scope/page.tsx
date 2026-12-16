@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { CheckCircle, Microscope, Cpu } from "lucide-react"
+import { CheckCircle, Microscope, Cpu } from "@/components/ui/icons"
 import { createPageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = createPageMetadata("Aims and Scope", "Explore MJASI's aims and the applied-science disciplines it publishes.", "/about/aims-scope")
@@ -17,16 +17,15 @@ export default function AimsScopePage() {
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
                 <div className="grid md:grid-cols-3 gap-12">
                     {/* Main Content */}
-                    <div className="md:col-span-2 space-y-12">
+                    <div className="md:col-span-2 space-y-8">
 
                         <section>
-                            <h2 className="text-2xl font-bold text-mubas-dark-blue mb-8 flex items-center gap-3">
-                                <div className="h-8 w-1 bg-mubas-gold" />
+                            <h2 className="text-2xl font-semibold text-mubas-dark-blue mb-2 flex items-center gap-3">
                                 Our Objective
                             </h2>
                             <div className="space-y-6 text-gray-700 leading-relaxed text-lg">
                                 <p>
-                                    The <span className="font-bold text-mubas-dark-blue">Malawi Journal of Applied Sciences and Innovation (MJASI)</span> disseminates well-written, high-quality findings from applied scientific research through original research and review articles.
+                                    The <span className="font-medium text-mubas-dark-blue/70">Malawi Journal of Applied Sciences and Innovation (MJASI)</span> disseminates well-written, high-quality findings from applied scientific research through original research and review articles.
                                 </p>
                                 <p>
                                     MJASI welcomes research that advances knowledge and responds to scientific and societal needs in Malawi, Africa, and the wider world.
@@ -34,9 +33,8 @@ export default function AimsScopePage() {
                             </div>
                         </section>
 
-                        <section>
-                            <h2 className="text-2xl font-bold text-mubas-dark-blue mb-8 flex items-center gap-3">
-                                <div className="h-8 w-1 bg-mubas-process-blue" />
+                        <section className="pt-8 border-t border-gray-200">
+                            <h2 className="text-2xl font-semibold text-mubas-dark-blue mb-2 flex items-center gap-3">
                                 Disciplinary Scope
                             </h2>
                             <p className="text-gray-600 mb-8">
@@ -80,21 +78,23 @@ export default function AimsScopePage() {
                     {/* Sidebar / Quick Info */}
                     <div className="space-y-6">
                         <div className="bg-mubas-dark-blue text-white p-8 group">
-                            <h3 className="font-bold mb-4 uppercase tracking-widest flex items-center gap-3">
-                                <div className="w-2 h-2 rounded-full bg-mubas-gold" />
+                            <h3 className="font-semibold flex mb-1 items-center gap-2 text-lg">
                                 Peer Review
                             </h3>
-                            <p className="text-gray-300 text-sm leading-relaxed mb-6">
+                            <p className="text-gray-300 text-base leading-5.5">
                                 All submissions are peer reviewed against relevance, quality, importance, originality, clarity, and fit with the journal&apos;s aims and scope.
                             </p>
                         </div>
 
-                        <div className="p-8 border border-gray-100 bg-mubas-neutral">
-                            <h3 className="font-bold text-mubas-dark-blue mb-4 uppercase tracking-widest">Open Access</h3>
-                            <p className="text-sm text-gray-600 leading-relaxed">
+                        <div className="bg-mubas-process-blue text-white p-8 group">
+                            <h3 className="font-semibold flex mb-1 items-center gap-2 text-lg">
+                                Open Access
+                            </h3>
+                            <p className="text-gray-300 text-base leading-5.5">
                                 This is an open access journal: all content is freely available to the global research community without charge.
                             </p>
                         </div>
+
                     </div>
                 </div>
             </div>

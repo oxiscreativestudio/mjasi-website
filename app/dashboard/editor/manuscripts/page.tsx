@@ -27,7 +27,7 @@ import {
   TrendingUp,
   Clock,
   Users
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 
 const statusOptions = [

@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button"
 import { useAuth } from "@/contexts/auth-context"
 import { useSetPassword } from "@/hooks/use-api"
 import { toast } from "sonner"
-import { Loader2, CheckCircle2, AlertCircle } from "lucide-react"
+import { Loader2, CheckCircle2, AlertCircle } from "@/components/ui/icons"
 
 const setPasswordSchema = z.object({
     password: z.string().min(8, "Password must be at least 8 characters"),

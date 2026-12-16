@@ -25,7 +25,7 @@ import {
   ThumbsDown,
   MessageSquare,
   User,
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 export default function EditorReviewsPage() {
   const [search, setSearch] = useState("")

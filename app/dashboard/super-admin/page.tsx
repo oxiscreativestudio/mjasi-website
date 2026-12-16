@@ -4,7 +4,7 @@ import { RequireRole } from "@/components/require-role"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { useAdminStats, useAdminActivity } from "@/hooks/use-api"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
-import { Users, FileText, BookOpen, BookMarked, Settings, UserPlus, BarChart, AlertTriangle, CheckCircle, Clock, Shield, Database } from "lucide-react"
+import { Users, FileText, BookOpen, BookMarked, Settings, UserPlus, BarChart, AlertTriangle, CheckCircle, Clock, Shield, Database } from "@/components/ui/icons"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 

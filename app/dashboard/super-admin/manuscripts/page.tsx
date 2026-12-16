@@ -36,7 +36,7 @@ import {
   ExternalLink,
   Mail,
   FileCheck,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
 
 export default function AdminManuscriptsPage() {

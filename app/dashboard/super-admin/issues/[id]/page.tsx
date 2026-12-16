@@ -24,7 +24,7 @@ import {
   FileText,
   Image as ImageIcon,
   Download,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { useIssue, useDeleteIssue, useDownloadIssue, useDownloadIssueCover } from "@/hooks/use-api"
 import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"

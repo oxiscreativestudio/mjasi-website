@@ -3,7 +3,7 @@
 import { Card, CardContent, CardHeader } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import { MapPin, BookOpen } from "lucide-react"
+import { MapPin, BookOpen } from "@/components/ui/icons"
 import Link from "next/link"
 import { cn } from "@/lib/utils"
 

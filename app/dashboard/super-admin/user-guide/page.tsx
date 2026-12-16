@@ -11,7 +11,7 @@ import {
     BarChart,
     Shield,
     Info
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 const sections = [
     {

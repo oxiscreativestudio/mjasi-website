@@ -1,7 +1,7 @@
 "use client"
 
 import { NotificationsList } from "@/components/dashboard/notifications-list"
-import { Bell, Home } from "lucide-react"
+import { Bell, Home } from "@/components/ui/icons"
 import Link from "next/link"
 
 export default function NotificationsPage() {

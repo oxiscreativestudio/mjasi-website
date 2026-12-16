@@ -2,7 +2,7 @@
 
 import React, { useMemo } from "react"
 import { Progress } from "@/components/ui/progress"
-import { ShieldCheck, ShieldAlert, Shield } from "lucide-react"
+import { ShieldCheck, ShieldAlert, Shield } from "@/components/ui/icons"
 import { cn } from "@/lib/utils"
 
 interface PasswordStrengthProps {

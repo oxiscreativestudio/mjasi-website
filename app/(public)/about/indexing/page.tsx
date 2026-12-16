@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { ShieldCheck, Globe, Activity, Award } from "lucide-react"
+import { ShieldCheck, Globe, Activity, Award } from "@/components/ui/icons"
 
 export const metadata: Metadata = {
     title: "Indexing & Abstracting - MJASI",
@@ -19,14 +19,14 @@ export default function IndexingPage() {
 
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20">
                 <div className="max-w-5xl mx-auto">
-                    <div className="flex flex-col md:flex-row items-center gap-12 mb-20 bg-mubas-neutral p-10 border border-gray-100">
-                        <div className="md:w-1/3">
-                            <div className="w-24 h-24 bg-white flex items-center justify-center mb-6">
-                                <Globe className="h-10 w-10 text-mubas-gold stroke-1" />
+                    <div className="flex flex-col md:flex-row items-center justify-center gap-12 mb-20 bg-mubas-gold/20 p-10">
+                        <div className="">
+                            <div className="w-24 h-24 bg-mubas-dark-blue rounded-full flex items-center justify-center">
+                                <Globe className="h-10 w-10 text-white stroke-1" />
                             </div>
-                            <h2 className="text-2xl font-bold text-mubas-dark-blue uppercase tracking-tighter">Global Reach</h2>
                         </div>
-                        <div className="md:w-2/3">
+                        <div className="">
+                            <h2 className="text-2xl font-semibold mb-2 text-mubas-dark-blue">Global Reach</h2>
                             <p className="text-lg text-gray-600 leading-relaxed">
                                 MJASI&apos;s indexing and abstracting information will be published here when confirmed by the editorial team. Please contact the journal office if you need current information.
                             </p>
@@ -36,8 +36,7 @@ export default function IndexingPage() {
                     <div className="grid md:grid-cols-2 gap-8 mb-20">
                         {/* Current Indexing */}
                         <div className="space-y-6">
-                            <h3 className="text-xs font-bold text-mubas-dark-blue uppercase tracking-[0.3em] flex items-center gap-3">
-                                <div className="w-1.5 h-1.5 rounded-full bg-mubas-gold" />
+                            <h3 className="text-xl font-semibold text-mubas-dark-blue flex items-center gap-3">
                                 Indexing Information
                             </h3>
                             <div className="grid gap-4">
@@ -60,8 +59,7 @@ export default function IndexingPage() {
 
                         {/* Targeted */}
                         <div className="space-y-6">
-                            <h3 className="text-xs font-bold text-gray-400 uppercase tracking-[0.3em] flex items-center gap-3">
-                                <div className="w-1.5 h-1.5 rounded-full bg-gray-200" />
+                            <h3 className="text-xl font-semibold text-mubas-dark-blue flex items-center gap-3">
                                 Metrics
                             </h3>
                             <div className="grid gap-4">
@@ -83,37 +81,30 @@ export default function IndexingPage() {
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-12 border-t border-gray-100 pt-16">
-                        <div className="flex gap-6">
-                            <div className="flex-shrink-0 w-12 h-12 bg-mubas-gold/10 flex items-center justify-center">
-                                <Activity className="h-6 w-6 text-mubas-gold" />
+                        <div className="flex flex-col gap-2">
+                            <div className="flex-shrink-0 w-16 h-16 bg-mubas-gold rounded-full flex items-center justify-center">
+                                <Activity className="h-8 w-8 text-white stroke-1" />
                             </div>
                             <div>
-                                <h4 className="font-bold text-mubas-dark-blue mb-2 uppercase tracking-wide">Dynamic Metrics</h4>
-                                <p className="text-sm text-gray-600 leading-relaxed">
+                                <h4 className="font-semibold text-lg text-mubas-dark-blue mb-1">Dynamic Metrics</h4>
+                                <p className="text-base text-gray-600 leading-relaxed">
                                     Article-level metrics may be displayed with published research when available.
                                 </p>
                             </div>
                         </div>
-                        <div className="flex gap-6">
-                            <div className="flex-shrink-0 w-12 h-12 bg-mubas-process-blue/10 flex items-center justify-center">
-                                <Award className="h-6 w-6 text-mubas-process-blue" />
+                        <div className="flex flex-col gap-2">
+                            <div className="flex-shrink-0 w-16 h-16 bg-mubas-process-blue rounded-full flex items-center justify-center">
+                                <Award className="h-8 w-8 text-white stroke-1" />
                             </div>
                             <div>
-                                <h4 className="font-bold text-mubas-dark-blue mb-2 uppercase tracking-wide">Academic Integrity</h4>
-                                <p className="text-sm text-gray-600 leading-relaxed">
+                                <h4 className="font-semibold text-lg text-mubas-dark-blue mb-1">Academic Integrity</h4>
+                                <p className="text-base text-gray-600 leading-relaxed">
                                     The journal&apos;s peer-review criteria are relevance, quality, importance, originality, clarity, and fit with its aims and scope.
                                 </p>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div className="mt-20 bg-mubas-neutral p-8 border border-gray-100">
-                <h3 className="font-bold text-mubas-dark-blue mb-2 uppercase tracking-widest">Note on Metrics</h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                    This page does not make claims about database coverage or impact factors. Check the relevant indexing service directly or contact MJASI for confirmed information.
-                </p>
             </div>
         </div>
     )

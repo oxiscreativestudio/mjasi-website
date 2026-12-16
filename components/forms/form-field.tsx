@@ -2,7 +2,7 @@
 
 import React from "react"
 import { Label } from "@/components/ui/label"
-import { AlertCircle } from "lucide-react"
+import { AlertCircle } from "@/components/ui/icons"
 import { cn } from "@/lib/utils"
 
 interface FormFieldProps {

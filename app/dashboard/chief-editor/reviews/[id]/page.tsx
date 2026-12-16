@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { useReview } from "@/hooks/use-api"
-import { ArrowLeft, Edit, CalendarDays, User, FileText, AlignLeft, UserCheck } from "lucide-react"
+import { ArrowLeft, Edit, CalendarDays, User, FileText, AlignLeft, UserCheck } from "@/components/ui/icons"
 
 export default function AdminReviewDetailsPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params)

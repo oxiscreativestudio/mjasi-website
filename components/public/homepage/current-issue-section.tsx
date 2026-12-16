@@ -5,7 +5,7 @@ import Image from "next/image"
 import { usePublicIssues } from "@/hooks/use-api"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { Calendar, Layers, User } from "lucide-react"
+import { Calendar, Layers, User } from "@/components/ui/icons"
 import { CurrentIssueSkeleton } from "../skeletons"
 
 export function CurrentIssueSection() {

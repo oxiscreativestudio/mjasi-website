@@ -10,7 +10,7 @@ import {
     Gavel,
     Lightbulb,
     BookOpen
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 const sidebarItems = [
     { label: "Overview", href: "/dashboard/associate-editor/user-guide", icon: BookOpen },

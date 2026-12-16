@@ -30,7 +30,7 @@ import {
   Trash2,
   ThumbsDown,
   MessageSquare,
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 export default function AdminReviewsPage() {
   const [search, setSearch] = useState("")

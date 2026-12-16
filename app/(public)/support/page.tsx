@@ -18,7 +18,7 @@ import {
     HelpCircle,
     MonitorSmartphone,
     Scale
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 export const metadata: Metadata = {
     title: "Support – Malawi Journal of Applied Sciences and Innovation | MJASI",

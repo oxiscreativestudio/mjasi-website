@@ -34,7 +34,7 @@ import {
     AlertCircle,
     Globe,
     BookOpen
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { Badge } from "@/components/ui/badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"

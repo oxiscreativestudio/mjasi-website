@@ -8,7 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { StatusBadge } from "@/components/status-badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
-import { ArrowLeft, Download, Edit, Calendar, Clock } from "lucide-react"
+import { ArrowLeft, Download, Edit, Calendar, Clock } from "@/components/ui/icons"
 import Link from "next/link"
 
 export default function ManuscriptDetailsPage({ params }: { params: Promise<{ id: string }> }) {

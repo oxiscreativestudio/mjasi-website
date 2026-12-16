@@ -23,7 +23,7 @@ import {
   Calendar,
   Search,
   ChevronRight,
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 const statusLabels: Record<string, string> = {
   submitted: "Submitted",

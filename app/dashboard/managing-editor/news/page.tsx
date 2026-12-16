@@ -1,6 +1,6 @@
 import { RequireRole } from "@/components/require-role"
 import { NewsTable } from "@/components/dashboard/news/news-table"
-import { Newspaper } from "lucide-react"
+import { Newspaper } from "@/components/ui/icons"
 
 export default function ManagingEditorNewsPage() {
     return (

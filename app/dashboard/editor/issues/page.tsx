@@ -28,7 +28,7 @@ import {
   Edit,
   Calendar,
   Layers,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { useIssues, useUpdateIssue, useDeleteIssue, useBulkDeleteIssues } from "@/hooks/use-api"
 import { DeleteConfirmationDialog } from "@/components/ui/delete-confirmation-dialog"
 

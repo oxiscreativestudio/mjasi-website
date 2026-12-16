@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { StatusBadge } from "@/components/status-badge"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { Button } from "@/components/ui/button"
-import { FileText, Clock, CheckCircle, Send, ArrowRight, Plus, FileInput } from "lucide-react"
+import { FileText, Clock, CheckCircle, Send, ArrowRight, Plus, FileInput } from "@/components/ui/icons"
 import Link from "next/link"
 
 export default function AuthorDashboardPage() {

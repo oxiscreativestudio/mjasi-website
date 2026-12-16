@@ -13,7 +13,7 @@ import {
   Upload,
   AlertCircle,
   FileText,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { Checkbox } from "@/components/ui/checkbox"
 import { formatAuthors } from "@/lib/helpers"
 

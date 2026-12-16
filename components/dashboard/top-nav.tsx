@@ -27,7 +27,7 @@ import {
     FolderOpen,
     UserPlus,
     Menu,
-} from 'lucide-react'
+} from '@/components/ui/icons'
 import {
     Sheet,
     SheetContent,

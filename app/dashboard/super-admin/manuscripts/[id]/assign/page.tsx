@@ -13,7 +13,7 @@ import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { useAdminUsers, useAssignReviewers, useManuscript } from "@/hooks/use-api"
 import { mutate } from "swr"
 import { useToast } from "@/hooks/use-toast"
-import { ArrowLeft, Search, UserCheck, Users } from "lucide-react"
+import { ArrowLeft, Search, UserCheck, Users } from "@/components/ui/icons"
 import type { User } from "@/lib/types"
 import type { ApiError } from "@/lib/api"
 

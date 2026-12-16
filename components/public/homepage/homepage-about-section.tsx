@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, User, BookOpen, MapPin, ArchiveRestore, UserPen } from "lucide-react"
+import { ArrowRight, User, BookOpen, MapPin, ArchiveRestore, UserPen } from "@/components/ui/icons"
 
 export function HomepageAboutSection() {
     

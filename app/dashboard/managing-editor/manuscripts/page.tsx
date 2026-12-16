@@ -23,7 +23,7 @@ import {
     CheckCircle,
     TrendingUp,
     FileCheck
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 
 // Managing editors mostly care about Accepted manuscripts to turn into Issues/Articles

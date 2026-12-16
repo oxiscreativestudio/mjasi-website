@@ -8,7 +8,7 @@ import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { Button } from "@/components/ui/button"
 import { useManuscript } from "@/hooks/use-api"
 import { ManuscriptEditForm } from "@/components/forms/manuscript-editor-form"
-import { ArrowLeft } from "lucide-react"
+import { ArrowLeft } from "@/components/ui/icons"
 
 export default function AdminEditManuscriptPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params)

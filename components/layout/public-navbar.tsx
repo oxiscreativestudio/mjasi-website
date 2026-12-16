@@ -4,7 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useState } from "react"
-import { ChevronDown, LogOut, Menu, Search } from "lucide-react"
+import { ChevronDown, LogOut, Menu, Search } from "@/components/ui/icons"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
@@ -71,7 +71,7 @@ const navigationMenus: NavigationGroup[] = [
         heading: "Journal",
         links: [
           { label: "Editorial Board", href: "/editorial-team" },
-          { label: "Announcements", href: "/announcements" },
+          { label: "News & Announcements", href: "/news" },
           { label: "Contact", href: "/contact" },
           { label: "Support", href: "/support" },
         ],

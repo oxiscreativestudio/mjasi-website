@@ -16,7 +16,7 @@ import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { useIssue, useRemoveArticleFromIssue, useManuscripts, useAddArticleToIssue } from "@/hooks/use-api"
 import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"
-import { ArrowLeft, BookOpen, Trash2, Plus, Loader2 } from "lucide-react"
+import { ArrowLeft, BookOpen, Trash2, Plus, Loader2 } from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
 import { useState } from "react"
 import {

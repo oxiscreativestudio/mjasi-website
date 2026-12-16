@@ -36,7 +36,7 @@ import {
     Calendar,
     ExternalLink,
     Eye,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
 import { CategoryBadge } from "@/components/ui/category-badge"
 

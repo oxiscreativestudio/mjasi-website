@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { BookOpen, Globe, ShieldCheck } from "lucide-react"
+import { BookOpen, Globe, ShieldCheck } from "@/components/ui/icons"
 
 export const metadata: Metadata = {
     title: "History - MJASI",

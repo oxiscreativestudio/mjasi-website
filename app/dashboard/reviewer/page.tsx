@@ -42,7 +42,7 @@ import {
   AlertCircle,
   TrendingUp,
   Inbox
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { useToast } from "@/hooks/use-toast"
 import Link from "next/link"
 

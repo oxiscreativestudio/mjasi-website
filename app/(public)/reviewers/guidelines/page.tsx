@@ -1,6 +1,6 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { BookOpen, ShieldCheck, Clock, FileCheck, CheckCircle2, AlertTriangle, Scale, Info } from "lucide-react"
+import { BookOpen, ShieldCheck, Clock, FileCheck, CheckCircle2, AlertTriangle, Scale, Info } from "@/components/ui/icons"
 import { createPageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = createPageMetadata("Reviewer Guidelines", "Follow rigorous, constructive, and fair peer-review practices for the Malawi Journal of Applied Sciences and Innovation.", "/reviewers/guidelines")

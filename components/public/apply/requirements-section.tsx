@@ -3,7 +3,7 @@
 import { ContentSection } from "@/components/shared"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { CheckCircle2, Clock, FileText, Award } from "lucide-react"
+import { CheckCircle2, Clock, FileText, Award } from "@/components/ui/icons"
 import { MUBAS_COLORS } from "@/lib/constants"
 import { GRID_CLASSES } from "@/lib/styles"
 

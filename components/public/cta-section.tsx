@@ -1,7 +1,7 @@
 'use client'
 
 import Link from "next/link"
-import { TrendingUp, BookOpen } from "lucide-react"
+import { TrendingUp, BookOpen } from "@/components/ui/icons"
 import { Button } from "@/components/ui/button"
 
 export function CTASection() {

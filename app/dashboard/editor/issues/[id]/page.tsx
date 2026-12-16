@@ -23,7 +23,7 @@ import {
   Trash2,
   FileText,
   Image as ImageIcon,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { useIssue, useDeleteIssue } from "@/hooks/use-api"
 import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"

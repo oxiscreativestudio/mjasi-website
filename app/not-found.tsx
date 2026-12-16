@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { FileQuestion, ExternalLink } from "lucide-react"
+import { FileQuestion, ExternalLink } from "@/components/ui/icons"
 import { Button } from "@/components/ui/button"
 
 export default function GlobalNotFound() {

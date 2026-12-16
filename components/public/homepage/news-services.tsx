@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight } from "@/components/ui/icons"
 
 import { Button } from "@/components/ui/button"
 import { useNews } from "@/hooks/use-api"

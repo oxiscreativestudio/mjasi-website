@@ -15,7 +15,7 @@ import {
     Calendar,
     ArrowLeft,
     Check,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { Checkbox } from "@/components/ui/checkbox"
 import { formatAuthors } from "@/lib/helpers"
 import Link from "next/link"

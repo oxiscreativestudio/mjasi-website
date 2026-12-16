@@ -23,7 +23,7 @@ import {
     FileUp,
     Sparkles,
     ShieldCheck,
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { formatAuthors } from "@/lib/helpers"
 
 export default function PrepareManuscriptPage() {

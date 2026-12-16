@@ -19,7 +19,7 @@ import {
     Calendar,
     ExternalLink,
     Eye
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { cn } from "@/lib/utils"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"

@@ -7,7 +7,7 @@
 
 import Link from "next/link"
 import { ReactNode } from "react"
-import { ChevronRight } from "lucide-react"
+import { ChevronRight } from "@/components/ui/icons"
 
 interface CTAButtonProps {
     /** Button label text */

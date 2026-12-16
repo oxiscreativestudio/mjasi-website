@@ -11,7 +11,7 @@ import {
     Edit3,
     Key,
     HelpCircle
-} from "lucide-react"
+} from "@/components/ui/icons"
 
 const sections = [
     {

@@ -2,7 +2,7 @@
 
 import { RequireRole } from "@/components/require-role"
 import { NewsForm } from "@/components/dashboard/news/news-form"
-import { ArrowLeft, PlusCircle } from "lucide-react"
+import { ArrowLeft, PlusCircle } from "@/components/ui/icons"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 

@@ -18,7 +18,7 @@ import {
     BookOpen,
     Trash2,
     AlertCircle
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { Badge } from "@/components/ui/badge"
 import { useRouter } from "next/navigation"
 import { formatAuthors } from "@/lib/helpers"

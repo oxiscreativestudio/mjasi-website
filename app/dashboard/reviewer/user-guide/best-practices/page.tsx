@@ -1,7 +1,7 @@
 "use client"
 
 import React from "react"
-import { ArrowLeft, Lightbulb, Zap, Rocket, HelpCircle } from "lucide-react"
+import { ArrowLeft, Lightbulb, Zap, Rocket, HelpCircle } from "@/components/ui/icons"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 

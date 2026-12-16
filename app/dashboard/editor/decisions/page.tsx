@@ -37,7 +37,7 @@ import {
     Clock,
     ArrowRight,
     Gavel
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { mutate } from "swr"
 import type { ApiError } from "@/lib/api"

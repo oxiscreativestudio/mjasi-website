@@ -22,7 +22,7 @@ import {
     Filter,
     Edit,
     Trash
-} from "lucide-react"
+} from "@/components/ui/icons"
 import { Input } from "@/components/ui/input"
 import { useUsers } from "@/hooks/use-api"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"

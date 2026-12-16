@@ -38,7 +38,7 @@ import {
   Clock,
   BookOpen,
   UserPlus
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { formatAuthors } from "@/lib/helpers"
 import { mutate } from "swr"

@@ -2,13 +2,13 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { ArrowUpRight, Mail } from "lucide-react"
+import { ArrowUpRight, Mail } from "@/components/ui/icons"
 import { useBoardMembers } from "@/hooks/use-api"
 import { Skeleton } from "@/components/ui/skeleton"
 import { MemberCard } from "@/components/ui/member-card"
 import { boardMemberRoleLabel } from "@/lib/role-utils"
 import { HeroSection } from "@/components/shared"
-import { Search } from "lucide-react"
+import { Search } from "@/components/ui/icons"
 import { useState } from "react"
 
 export default function EditorialTeamPage() {

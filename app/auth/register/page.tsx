@@ -1,6 +1,6 @@
 import { RegisterForm } from "@/components/auth/register-form"
 import { Card, CardContent } from "@/components/ui/card"
-import { FileText, Clock, Shield } from "lucide-react"
+import { FileText, Clock, Shield } from "@/components/ui/icons"
 import Link from "next/link"
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"

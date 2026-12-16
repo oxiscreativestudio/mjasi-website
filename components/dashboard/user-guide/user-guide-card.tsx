@@ -2,14 +2,15 @@
 
 import React from "react"
 import Link from "next/link"
-import { LucideIcon, ChevronRight } from "lucide-react"
+import { ChevronRight } from "@/components/ui/icons"
+import type { HugeIconComponent } from "@/components/ui/icons"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 
 interface UserGuideCardProps {
   title: string
   description: string
-  icon: LucideIcon
+  icon: HugeIconComponent
   href: string
   className?: string
 }

@@ -26,7 +26,7 @@ import {
     TrendingUp,
     Clock,
     Users
-} from "lucide-react"
+} from "@/components/ui/icons"
 import Link from "next/link"
 import { formatAuthors } from "@/lib/helpers"
 
