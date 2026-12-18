@@ -140,15 +140,12 @@ export function PublicNavbar() {
           {SITE_CONFIG.PUBLISHER_STATEMENT}
         </p>
 
-        <div className="ml-auto flex items-center gap-2 sm:ml-0 xl:hidden">
-
-          <Link
+        <Link
             href="/editorial-team"
             className={`relative text-white ml-auto flex h-full items-center px-3 text-[12px] font-normal transition-colors hover:text-mubas-gold`}
           >
-            Editorial Board
-          </Link>
-        </div>
+          Editorial Board
+        </Link>
       </div>
       <div className="mx-auto flex h-[68px] max-w-[1600px] items-center gap-3 px-4 sm:px-6 lg:px-8">
         <Link
