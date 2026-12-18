@@ -133,7 +133,7 @@ export function PublicNavbar() {
             className="h-12 w-12"
             priority
           />
-          <MjasiLogo type="brandmark" color="primary" width={22} alt="MJASI home" className="sm:hidden" priority />
+          <MjasiLogo type="horizontal" color="primary" width={22} alt="MJASI home" className="sm:hidden h-12" priority />
           <MjasiLogo type="horizontal" color="primary" width={150} alt="MJASI home" className="hidden sm:block h-12" priority />
         </Link>
 
@@ -244,9 +244,8 @@ export function PublicNavbar() {
             <SheetContent side="right" className="w-[340px] max-w-[90vw] overflow-y-auto p-0">
               <SheetHeader className="border-b px-5 py-4 text-left">
                 <SheetTitle className="flex items-center gap-2 text-sm font-medium text-mubas-dark-blue">
-                  <Image src="/mubas/mubas_logo_sky_blue.png" alt="MUBAS" width={26} height={26} />
-                  <MjasiLogo type="brandmark" color="primary" width={34} alt="" />
-                  {SITE_CONFIG.SHORT_NAME}
+                  <Image src="/mubas/mubas_logo_sky_blue.png" alt="MUBAS" width={26} height={26} className="h-16 w-16" />
+                  <MjasiLogo type="badge" color="primary" width={24} alt="" className="h-16 w-16" />
                 </SheetTitle>
                 <SheetDescription className="sr-only">
                   Navigate journal publications, information, and author resources.

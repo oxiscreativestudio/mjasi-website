@@ -51,26 +51,24 @@ export default function SubmissionProcessPage() {
                 description="Follow these five structured steps to submit your research to the Malawi Journal of Applied Sciences and Innovation."
             />
 
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20">
-                <div className="mx-auto">
+            <div className="container mx-auto px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+                <div className="mx-auto max-w-6xl">
 
                     {/* Step Cards / Timeline */}
-                    <div className="grid grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-8">
                         {steps.map((step, index) => (
                             <div key={index} className="group relative">
-                                <div className="rounded-md flex flex-col gap-2 items-start bg-mubas-process-blue/5 p-8 transition-all duration-500">
-                                    <div className="flex flex-row gap-3 items-center justify-center">
+                                <div className="flex h-full flex-col items-start gap-2 rounded-md bg-mubas-process-blue/5 p-5 transition-all duration-500 sm:p-8">
+                                    <div className="flex flex-row items-center gap-3">
                                         {/* Step Number & Icon */}
-                                        <div className="flex-shrink-0 rounded-sm flex items-center justify-center w-14 h-14 bg-white relative">
-                                            
+                                        <div className="relative flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-sm bg-white sm:h-14 sm:w-14">
                                             <div className="text-mubas-dark-blue stroke-1">
                                                 {step.icon}
                                             </div>
-                                            
                                         </div>
-                                        <div className={`flex flex-col`}>
-                                            <div className={`text-mubas-process-blue flex text-xs tracking-wider font-extrabold`}>STEP 0{index + 1}</div>
-                                            <h3 className="text-xl font-semibold text-mubas-dark-blue tracking-tight">
+                                        <div className="flex min-w-0 flex-col">
+                                            <div className="flex text-xs font-extrabold tracking-wider text-mubas-process-blue">STEP 0{index + 1}</div>
+                                            <h3 className="text-lg font-semibold tracking-tight text-mubas-dark-blue sm:text-xl">
                                                 {step.title}
                                             </h3>
                                         </div>
@@ -79,7 +77,7 @@ export default function SubmissionProcessPage() {
                                     {/* Content */}
                                     <div className="flex-grow flex-col flex">
                                         
-                                        <p className="text-gray-600 font-normal leading-relaxed text-sm md:text-base">
+                                        <p className="text-sm font-normal leading-relaxed text-gray-600 md:text-base">
                                             {step.desc}
                                         </p>
                                     </div>
@@ -94,18 +92,18 @@ export default function SubmissionProcessPage() {
                     </div>
 
                     {/* CTA Section */}
-                    <div className="mt-20 bg-mubas-dark-blue p-16 text-left relative overflow-hidden rounded-lg">
+                    <div className="relative mt-12 overflow-hidden rounded-lg bg-mubas-dark-blue p-5 text-left sm:mt-16 sm:p-8 lg:mt-20 lg:p-16">
 
                         <div className="relative z-10">
-                            <h3 className="text-3xl font-semibold text-white mb-1 tracking-tight">After Submission</h3>
-                            <p className="text-gray-300 mb-8 max-w-2xl font-normal leading-relaxed">
+                            <h3 className="mb-1 text-2xl font-semibold tracking-tight text-white sm:text-3xl">After Submission</h3>
+                            <p className="mb-8 max-w-2xl font-normal leading-relaxed text-gray-300">
                                 You will receive a confirmation email immediately. The Editorial Office will perform an initial screening before assigning reviewers. You can track your manuscript&apos;s real-time status through your author dashboard.
                             </p>
-                            <div className="flex flex-col sm:flex-row gap-4 justify-left">
-                                <Button className="bg-mubas-process-blue text-base rounded-md  hover:bg-mubas-process-blue/80 text-white font-medium px-6 py-4 border-none" asChild>
+                            <div className="flex flex-col gap-4 sm:flex-row">
+                                <Button className="w-full border-none bg-mubas-process-blue px-6 py-4 text-base font-medium text-white hover:bg-mubas-process-blue/80 sm:w-auto" asChild>
                                     <a href="/auth/register">Submit Manuscript</a>
                                 </Button>
-                                <Button variant="outline" className="border-white/20 text-base rounded-md text-white hover:bg-white font-medium px-6 py-4" asChild>
+                                <Button variant="outline" className="w-full rounded-md border-white/20 px-6 py-4 text-base font-medium text-white hover:bg-white sm:w-auto" asChild>
                                     <a href="/authors/guidelines">Review Guidelines</a>
                                 </Button>
                             </div>
