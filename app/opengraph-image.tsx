@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export const runtime = "edge"
 export const alt = "Malawi Journal of Applied Sciences and Innovation"
@@ -25,6 +26,9 @@ export default function OpenGraphImage() {
             </div>
             <div style={{ color: "#b9d9ec", fontSize: 32, marginTop: 28 }}>
                 Peer-reviewed, open-access research in applied sciences and innovation
+            </div>
+            <div style={{ color: "#edd899", fontSize: 22, marginTop: 32 }}>
+                {SITE_CONFIG.PUBLISHER_STATEMENT}
             </div>
         </div>,
         size,

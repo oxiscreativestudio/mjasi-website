@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { HeroSection } from "@/components/shared"
+import { HeroSection, JournalIdentity } from "@/components/shared"
 import { ShieldCheck, Globe, Activity, Award } from "@/components/ui/icons"
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export default function IndexingPage() {
 
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-20">
                 <div className="max-w-5xl mx-auto">
-                    <div className="flex flex-col md:flex-row items-center justify-center gap-12 mb-20 bg-mubas-gold/20 p-10">
+                    <div className="flex flex-col md:flex-row items-center justify-center gap-12 mb-12 bg-mubas-gold/20 p-10">
                         <div className="">
                             <div className="w-24 h-24 bg-mubas-dark-blue rounded-full flex items-center justify-center">
                                 <Globe className="h-10 w-10 text-white stroke-1" />
@@ -31,6 +31,18 @@ export default function IndexingPage() {
                                 MJASI&apos;s indexing and abstracting information will be published here when confirmed by the editorial team. Please contact the journal office if you need current information.
                             </p>
                         </div>
+                    </div>
+
+                    <div className="mb-16 rounded-md border border-gray-200 bg-mubas-neutral/60 p-6 sm:p-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                        <div>
+                            <p className="text-xs font-bold uppercase tracking-widest text-mubas-process-blue mb-1">
+                                Journal Identification
+                            </p>
+                            <h3 className="text-lg font-semibold text-mubas-dark-blue">
+                                Official Registration &amp; Publisher
+                            </h3>
+                        </div>
+                        <JournalIdentity variant="light" align="right" showPublisher />
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-8 mb-20">

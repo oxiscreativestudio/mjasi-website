@@ -29,3 +29,6 @@ export {
   MjasiVerticalShortLogo,
 } from "./mjasi-logo"
 export type { MjasiLogoColor, MjasiLogoFormat, MjasiLogoProps, MjasiLogoType } from "./mjasi-logo"
+
+export { JournalIdentity, SocialMediaLinks } from "./journal-identity"
+export type { JournalIdentityProps, SocialMediaLinksProps } from "./journal-identity"

@@ -1,9 +1,41 @@
 import { Metadata } from "next"
 import { HeroSection } from "@/components/shared"
-import { CheckCircle, Microscope, Cpu } from "@/components/ui/icons"
+import { Microscope, Cpu } from "@/components/ui/icons"
 import { createPageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = createPageMetadata("Aims and Scope", "Explore MJASI's aims and the applied-science disciplines it publishes.", "/about/aims-scope")
+
+// Disciplinary scope data (edit topics here)
+const SCOPE_GROUPS = [
+    {
+        title: "Applied & Natural Sciences",
+        Icon: Microscope,
+        bar: "bg-mubas-gold",
+        number: "text-mubas-gold",
+        areas: [
+            ["Applied Biology", "Biochemistry", "Microbiology"],
+            ["Applied Physics", "Mathematics", "Statistics"],
+            ["Ecology", "Environment", "Entomology"],
+            ["Food Technology", "Safety", "Nutrition"],
+            ["Community Health", "Epidemiology", "Infectious Diseases"],
+            ["Energy", "Water", "Sanitation"],
+        ],
+    },
+    {
+        title: "Technology & Innovation",
+        Icon: Cpu,
+        bar: "bg-mubas-process-blue",
+        number: "text-mubas-process-blue",
+        areas: [
+            ["Artificial Intelligence", "Computer Science"],
+            ["Information and Communication Technologies"],
+            ["Information Systems", "E-Services", "Web Technology"],
+            ["Grid Computing", "Robotics", "Nanotechnology"],
+            ["Engineering", "The Built Environment"],
+            ["Occupational Health and Safety"],
+        ],
+    },
+]
 
 export default function AimsScopePage() {
     return (
@@ -41,35 +73,50 @@ export default function AimsScopePage() {
                                 The journal welcomes original research and review articles across a broad range of applied-science disciplines, including:
                             </p>
 
-                            <div className="grid sm:grid-cols-2 gap-6">
-                                <div className="bg-mubas-neutral p-6 border border-gray-100 group hover:border-mubas-gold transition-colors">
-                                    <div className="w-12 h-12 bg-white flex items-center justify-center mb-6 shadow-sm">
-                                        <Microscope className="h-6 w-6 text-mubas-process-blue" />
+                            <div className="space-y-8">
+                                {SCOPE_GROUPS.map(({ title, Icon, bar, number, areas }) => (
+                                    <div
+                                        key={title}
+                                        className="bg-white border border-gray-100 overflow-hidden group hover:border-mubas-gold transition-colors duration-300"
+                                    >
+                                        {/* Accent bar */}
+                                        <div className={`h-1 w-full ${bar}`} />
+
+                                        {/* Card header */}
+                                        <div className="bg-mubas-neutral px-6 py-5 flex items-center justify-between gap-4">
+                                            <div className="flex items-center gap-4">
+                                                <Icon className="h-12 w-12 text-mubas-process-blue" />
+                                                <h3 className="font-semibold text-2xl leading-5 sm:text-xl text-mubas-dark-blue">
+                                                    {title}
+                                                </h3>
+                                            </div>
+                                            <span className="hidden sm:block text-[10px] leading-0 py-2 px-4 rounded-full bg-mubas-dark-blue font-semibold text-white shrink-0">
+                                                {areas.length} focus areas
+                                            </span>
+                                        </div>
+
+                                        {/* Areas grid (1px divider lines via gap + bg) */}
+                                        <div className="grid sm:grid-cols-2 gap-px bg-gray-100">
+                                            {areas.map((topics, i) => (
+                                                <div key={i} className="bg-white p-5 flex gap-4 items-start">
+                                                    <span className={`text-sm font-bold tabular-nums leading-7 ${number}`}>
+                                                        {String(i + 1).padStart(2, "0")}
+                                                    </span>
+                                                    <ul className="flex flex-wrap gap-2">
+                                                        {topics.map((topic) => (
+                                                            <li
+                                                                key={topic}
+                                                                className="bg-mubas-neutral border border-gray-100 px-3 py-1 text-xs font-medium text-mubas-dark-blue"
+                                                            >
+                                                                {topic}
+                                                            </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+                                            ))}
+                                        </div>
                                     </div>
-                                    <h3 className="font-bold text-mubas-dark-blue mb-4 uppercase tracking-wider">Applied & Natural Sciences</h3>
-                                    <ul className="space-y-3 text-sm text-gray-600">
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-gold mt-0.5" /> Applied Biology, Biochemistry & Microbiology</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-gold mt-0.5" /> Applied Physics, Mathematics & Statistics</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-gold mt-0.5" /> Ecology, Environment & Entomology</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-gold mt-0.5" /> Food Technology, Safety & Nutrition</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-gold mt-0.5" /> Community Health, Epidemiology & Infectious Diseases</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-gold mt-0.5" /> Energy, Water & Sanitation</li>
-                                    </ul>
-                                </div>
-                                <div className="bg-mubas-neutral p-6 border border-gray-100 group hover:border-mubas-gold transition-colors">
-                                    <div className="w-12 h-12 bg-white flex items-center justify-center mb-6 shadow-sm">
-                                        <Cpu className="h-6 w-6 text-mubas-process-blue" />
-                                    </div>
-                                    <h3 className="font-bold text-mubas-dark-blue mb-4 uppercase tracking-wider">Technology & Innovation</h3>
-                                    <ul className="space-y-3 text-sm text-gray-600">
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-process-blue mt-0.5" /> Artificial Intelligence & Computer Science</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-process-blue mt-0.5" /> Information and Communication Technologies</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-process-blue mt-0.5" /> Information Systems, E-Services & Web Technology</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-process-blue mt-0.5" /> Grid Computing, Robotics & Nanotechnology</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-process-blue mt-0.5" /> Engineering & the Built Environment</li>
-                                        <li className="flex items-start gap-2"><CheckCircle className="h-4 w-4 text-mubas-process-blue mt-0.5" /> Occupational Health and Safety</li>
-                                    </ul>
-                                </div>
+                                ))}
                             </div>
                         </section>
 

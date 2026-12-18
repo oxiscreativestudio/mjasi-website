@@ -13,6 +13,7 @@ import { PublicArticleCard } from "./article-card"
 import type { Category, Article } from "@/lib/types"
 import Image from "next/image"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
+import { SITE_CONFIG } from "@/lib/constants"
 
 interface IssueDetailsProps {
   issueSlug: string
@@ -119,11 +120,14 @@ export function IssueDetails({ issueSlug }: IssueDetailsProps) {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-gray-500 flex items-center gap-1.5"><Book className="h-3.5 w-3.5" /> ISSN (Print)</span>
-                <span className="font-medium text-mubas-dark-blue">{issue.issn_print || "N/A"}</span>
+                <span className="font-medium text-mubas-dark-blue tabular-nums">{issue.issn_print || SITE_CONFIG.ISSN_PRINT}</span>
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-gray-500 flex items-center gap-1.5"><Layers className="h-3.5 w-3.5" /> ISSN (Online)</span>
-                <span className="font-medium text-mubas-dark-blue">{issue.issn_online || "N/A"}</span>
+                <span className="font-medium text-mubas-dark-blue tabular-nums">{issue.issn_online || SITE_CONFIG.ISSN_ONLINE}</span>
+              </div>
+              <div className="pt-2 border-t border-gray-200 text-xs text-gray-500">
+                Published by <span className="font-medium text-mubas-dark-blue">{SITE_CONFIG.PUBLISHER}</span>
               </div>
             </div>
           </div>

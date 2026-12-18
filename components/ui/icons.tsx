@@ -139,7 +139,11 @@ import {
   MinusIcon as HugeIcon135,
   GripVerticalIcon as HugeIcon136,
   ChevronUpIcon as HugeIcon137,
-  PanelLeftIcon as HugeIcon138
+  PanelLeftIcon as HugeIcon138,
+  Facebook02Icon as HugeIcon139,
+  NewTwitterIcon as HugeIcon140,
+  Linkedin02Icon as HugeIcon141,
+  YoutubeIcon as HugeIcon142
 } from "@hugeicons/core-free-icons"
 
 export type IconProps = SVGProps<SVGSVGElement> & {
@@ -300,3 +304,7 @@ export const GripVerticalIcon = (props: IconProps) => <HugeiconsIcon icon={HugeI
 export const ChevronUpIcon = (props: IconProps) => <HugeiconsIcon icon={HugeIcon137} {...props} />
 export const PanelLeftIcon = (props: IconProps) => <HugeiconsIcon icon={HugeIcon138} {...props} />
 export const Loader2Icon = (props: IconProps) => <HugeiconsIcon icon={HugeIcon44} {...props} />
+export const Facebook = (props: IconProps) => <HugeiconsIcon icon={HugeIcon139} {...props} />
+export const TwitterX = (props: IconProps) => <HugeiconsIcon icon={HugeIcon140} {...props} />
+export const Linkedin = (props: IconProps) => <HugeiconsIcon icon={HugeIcon141} {...props} />
+export const Youtube = (props: IconProps) => <HugeiconsIcon icon={HugeIcon142} {...props} />

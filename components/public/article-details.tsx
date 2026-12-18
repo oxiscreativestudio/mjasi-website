@@ -7,6 +7,7 @@ import { useToast } from "@/hooks/use-toast"
 import { LoadingSpinner } from "@/components/ui/loading-spinner"
 import { ArticleDetailSkeleton } from "./skeletons"
 import { canonicalUrl, SITE_NAME } from "@/lib/seo"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export function ArticleDetails({ articleSlug }: { articleSlug: string }) {
   const { data: article, isLoading, error } = usePublicArticle(articleSlug)
@@ -53,7 +54,12 @@ export function ArticleDetails({ articleSlug }: { articleSlug: string }) {
             url: canonicalUrl(`/articles/${article.slug}`),
             datePublished: article.published_at,
             author: authors,
-            publisher: { "@type": "Organization", name: SITE_NAME },
+            publisher: { "@type": "Organization", name: SITE_CONFIG.PUBLISHER },
+            isPartOf: {
+              "@type": "Periodical",
+              name: SITE_NAME,
+              issn: [SITE_CONFIG.ISSN_ONLINE, SITE_CONFIG.ISSN_PRINT],
+            },
           }),
         }}
       />
@@ -123,6 +129,18 @@ export function ArticleDetails({ articleSlug }: { articleSlug: string }) {
                 <dd className="mt-1 break-all text-sm font-bold text-mubas-dark-blue">{article.doi}</dd>
               </div>
             )}
+            <div className="py-3">
+              <dt className="text-xs text-[#666666]">ISSN (Online)</dt>
+              <dd className="mt-1 text-sm font-bold text-mubas-dark-blue tabular-nums">{SITE_CONFIG.ISSN_ONLINE}</dd>
+            </div>
+            <div className="py-3">
+              <dt className="text-xs text-[#666666]">ISSN (Print)</dt>
+              <dd className="mt-1 text-sm font-bold text-mubas-dark-blue tabular-nums">{SITE_CONFIG.ISSN_PRINT}</dd>
+            </div>
+            <div className="py-3">
+              <dt className="text-xs text-[#666666]">Publisher</dt>
+              <dd className="mt-1 text-sm font-bold text-mubas-dark-blue">{SITE_CONFIG.PUBLISHER}</dd>
+            </div>
             <div className="py-3">
               <dt className="text-xs text-[#666666]">Access</dt>
               <dd className="mt-1 text-sm font-bold text-mubas-dark-blue">Open access</dd>

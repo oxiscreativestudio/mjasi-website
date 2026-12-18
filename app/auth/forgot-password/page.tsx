@@ -6,6 +6,8 @@ import { Card, CardContent } from '@/components/ui/card'
 import { useForgotPassword } from '@/hooks/use-api'
 import { useToast } from '@/hooks/use-toast'
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
+import { JournalIdentity } from "@/components/shared/journal-identity"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export default function ForgotPasswordPage() {
     const router = useRouter()
@@ -33,8 +35,13 @@ export default function ForgotPasswordPage() {
                 >
                     <div className="relative z-10 mt-auto">
                         <div className="space-y-8 max-w-lg">
-                            <h2 className="text-3xl font-bold">MJASI Portal</h2>
-                            <p className="text-gray-300">Reset your password securely and get back to managing submissions.</p>
+                            <div className="space-y-4">
+                                <h2 className="text-3xl font-bold">MJASI Portal</h2>
+                                <p className="text-gray-300">Reset your password securely and get back to managing submissions.</p>
+                            </div>
+                            <div className="pt-6 border-t border-white/10">
+                                <JournalIdentity variant="dark" showPublisher />
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -87,6 +94,10 @@ export default function ForgotPasswordPage() {
                                 </form>
                             </CardContent>
                         </Card>
+
+                        <p className="mt-4 text-center text-[11px] leading-relaxed text-gray-500 lg:hidden">
+                            {SITE_CONFIG.PUBLISHER_STATEMENT}
+                        </p>
                     </div>
                 </div>
             </main>

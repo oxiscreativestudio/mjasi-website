@@ -1,6 +1,6 @@
 "use client"
 
-import { HeroSection } from "@/components/shared"
+import { HeroSection, JournalIdentity } from "@/components/shared"
 import { useState, type FormEvent } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -524,6 +524,8 @@ export default function ContactPage() {
                                 You can also reach the journal directly using
                                 the official contact information below.
                             </p>
+
+                            <JournalIdentity variant="compact" showPublisher className="mt-5" />
 
                         </div>
 

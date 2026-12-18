@@ -22,7 +22,7 @@ import { useToast } from "@/hooks/use-toast"
 import { mutate } from "swr"
 import type { Issue } from "@/lib/types"
 import { useCreateIssue, useUpdateIssue } from "@/hooks/use-api"
-import { JOURNAL_CATEGORIES } from "@/lib/constants"
+import { JOURNAL_CATEGORIES, SITE_CONFIG } from "@/lib/constants"
 
 type Mode = "create" | "edit"
 
@@ -75,8 +75,8 @@ export function IssueForm({
   const [description, setDescription] = useState("")
   const [theme, setTheme] = useState("")
   const [doiPrefix, setDoiPrefix] = useState("")
-  const [issnPrint, setIssnPrint] = useState("")
-  const [issnOnline, setIssnOnline] = useState("")
+  const [issnPrint, setIssnPrint] = useState(mode === "create" ? SITE_CONFIG.ISSN_PRINT : "")
+  const [issnOnline, setIssnOnline] = useState(mode === "create" ? SITE_CONFIG.ISSN_ONLINE : "")
   const [isSpecialIssue, setIsSpecialIssue] = useState(false)
   const [isVisible, setIsVisible] = useState(true)
   const [coverImage, setCoverImage] = useState<File | null>(null)
@@ -107,8 +107,8 @@ export function IssueForm({
     setDescription(issue.description || "")
     setTheme(issue.theme || "")
     setDoiPrefix(issue.doi_prefix || "")
-    setIssnPrint(issue.issn_print || "")
-    setIssnOnline(issue.issn_online || "")
+    setIssnPrint(issue.issn_print || SITE_CONFIG.ISSN_PRINT)
+    setIssnOnline(issue.issn_online || SITE_CONFIG.ISSN_ONLINE)
     setIsSpecialIssue(Boolean(issue.is_special_issue))
     setIsVisible(Boolean(issue.is_visible))
     setCoverPreview(issue.cover_image_url || null)
@@ -341,11 +341,11 @@ export function IssueForm({
               </div>
               <div className="space-y-2">
                 <Label>ISSN (Print)</Label>
-                <Input value={issnPrint} onChange={(e) => setIssnPrint(e.target.value)} disabled={isMutating} placeholder="1234-5678" />
+                <Input value={issnPrint} onChange={(e) => setIssnPrint(e.target.value)} disabled={isMutating} placeholder={SITE_CONFIG.ISSN_PRINT} />
               </div>
               <div className="space-y-2">
                 <Label>ISSN (Online)</Label>
-                <Input value={issnOnline} onChange={(e) => setIssnOnline(e.target.value)} disabled={isMutating} placeholder="1234-5678" />
+                <Input value={issnOnline} onChange={(e) => setIssnOnline(e.target.value)} disabled={isMutating} placeholder={SITE_CONFIG.ISSN_ONLINE} />
               </div>
             </div>
 

@@ -48,6 +48,7 @@ import { useRouter } from 'next/navigation'
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
 import { RoleSwitcher } from '@/components/dashboard/role-switcher'
 import { normalizeRoleName, roleDisplayName } from '@/lib/role-utils'
+import { SITE_CONFIG } from '@/lib/constants'
 
 interface NavItem {
     href: string
@@ -387,6 +388,19 @@ export function DashboardTopNav() {
 
     return (
         <header className="sticky top-0 z-50 bg-white border-b border-gray-200">
+            <div className="bg-mubas-process-blue text-white">
+                <div className="xl:w-[95%] mx-auto flex items-center justify-between gap-4 px-4 py-1.5 lg:px-8">
+                    <p className="text-[11px] font-normal text-white/95 truncate">
+                        {SITE_CONFIG.PUBLISHER_STATEMENT}
+                    </p>
+                    <Link
+                        href="/issues"
+                        className="hidden sm:inline-flex shrink-0 text-[11px] font-medium text-white/90 hover:text-mubas-gold transition-colors"
+                    >
+                        Public Journal
+                    </Link>
+                </div>
+            </div>
             <div className="xl:w-[95%] mx-auto px-4 lg:px-8">
                 <div className="flex items-center justify-between h-16">
                     {/* Logo */}
@@ -487,7 +501,7 @@ export function DashboardTopNav() {
                                         </div>
                                     </div>
                                 </div>
-                                <div className="p-6 bg-gray-50 border-t">
+                                <div className="p-6 bg-gray-50 border-t space-y-3">
                                     <div className="flex items-center gap-3">
                                         <div className="w-10 h-10 rounded-full bg-mubas-process-blue flex items-center justify-center text-white font-bold">
                                             {user?.name?.charAt(0).toUpperCase()}
@@ -497,6 +511,9 @@ export function DashboardTopNav() {
                                             <p className="text-xs text-gray-500 truncate">{user?.email}</p>
                                         </div>
                                     </div>
+                                    <p className="border-t border-gray-200 pt-3 text-[11px] leading-relaxed text-gray-500">
+                                        {SITE_CONFIG.PUBLISHER_STATEMENT}
+                                    </p>
                                 </div>
                             </SheetContent>
                         </Sheet>

@@ -42,6 +42,7 @@ import {
   Shield,
 } from '@/components/ui/icons'
 import { api } from '@/lib/api'
+import { JournalIdentity } from '@/components/shared/journal-identity'
 
 type GeneralSettings = {
   journalName: string
@@ -522,6 +523,12 @@ export default function AdminSettingsPage() {
                       </SelectContent>
                     </Select>
                   </div>
+                </div>
+                <div className="border border-gray-200 bg-gray-50/70 px-4 py-3">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-2">
+                    Official Journal Registration
+                  </p>
+                  <JournalIdentity variant="compact" showPublisher />
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-4 border border-dashed border-gray-200 bg-gray-50 px-4 py-3">
                   <div>

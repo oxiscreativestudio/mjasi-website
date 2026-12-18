@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button"
 import { ArrowLeft, BookOpen } from "@/components/ui/icons"
 import { IssueForm } from "@/components/forms/issue-form"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export default function NewIssuePage() {
   return (
@@ -65,7 +66,7 @@ export default function NewIssuePage() {
             {[
               { label: "Volume", desc: "Numeric ID" },
               { label: "Number", desc: "Issue sequence" },
-              { label: "ISSN", desc: "Print & Online" },
+              { label: "ISSN", desc: `${SITE_CONFIG.ISSN_PRINT} (Print) · ${SITE_CONFIG.ISSN_ONLINE} (Online)` },
               { label: "Status", desc: "Lifecycle state" },
             ].map((item) => (
               <div

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Calendar, Layers, User } from "@/components/ui/icons"
 import { CurrentIssueSkeleton } from "../skeletons"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export function CurrentIssueSection() {
   const { data, isLoading } = usePublicIssues({ per_page: 1 })
@@ -69,8 +70,8 @@ export function CurrentIssueSection() {
 
             {/* Meta */}
             <div className="mt-6 space-y-2 text-sm text-gray-600">
-              {issue.issn_print && <p><strong>ISSN (Print):</strong> {issue.issn_print}</p>}
-              {issue.issn_online && <p><strong>ISSN (Online):</strong> {issue.issn_online}</p>}
+              <p><strong>ISSN (Print):</strong> {issue.issn_print || SITE_CONFIG.ISSN_PRINT}</p>
+              <p><strong>ISSN (Online):</strong> {issue.issn_online || SITE_CONFIG.ISSN_ONLINE}</p>
               {issue.doi_prefix && <p><strong>DOI:</strong> {issue.doi_prefix}</p>}
             </div>
           </div>

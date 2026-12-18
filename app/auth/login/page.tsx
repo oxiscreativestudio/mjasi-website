@@ -6,6 +6,8 @@ import { CheckCircle2, Shield, FileText, Clock } from "@/components/ui/icons"
 import Link from "next/link"
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
+import { JournalIdentity } from "@/components/shared/journal-identity"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export const metadata = {
   title: "Login - MJASI",
@@ -50,6 +52,10 @@ export default function LoginPage() {
                     <p className="text-sm text-gray-300">Enterprise-grade security for your academic work</p>
                   </div>
                 </div>
+              </div>
+
+              <div className="pt-6 border-t border-white/10">
+                <JournalIdentity variant="dark" showPublisher />
               </div>
             </div>
           </div>
@@ -127,6 +133,10 @@ export default function LoginPage() {
                 </div>
               </CardContent>
             </Card>
+
+            <p className="mt-4 text-center text-[11px] leading-relaxed text-gray-500 lg:hidden">
+              {SITE_CONFIG.PUBLISHER_STATEMENT}
+            </p>
           </div>
         </div>
       </main>

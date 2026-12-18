@@ -164,7 +164,39 @@ export const API_ENDPOINTS = {
 export const SITE_CONFIG = {
     NAME: "Malawi Journal of Applied Sciences and Innovation",
     SHORT_NAME: "MJASI",
+    PUBLISHER: "Malawi University of Business and Applied Sciences",
+    PUBLISHER_SHORT: "MUBAS",
+    ISSN_ONLINE: "2522-6878",
+    ISSN_PRINT: "2311-7982",
+    PUBLISHER_STATEMENT: "Published by Malawi University of Business and Applied Sciences. ISSN 2522-6878 (Online), ISSN 2311-7982 (Print)",
     DESCRIPTION: "An international, peer-reviewed, open-access journal publishing original research and review articles across applied sciences.",
     KEYWORDS: ["applied sciences", "innovation", "research", "peer review", "open access"],
     DOMAIN: "mjasi.mw",
 } as const
+
+export const SOCIAL_LINKS = [
+    {
+        name: "Facebook",
+        label: "Follow MUBAS on Facebook",
+        href: process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK || "https://www.facebook.com/mubasmw",
+        key: "facebook",
+    },
+    {
+        name: "X",
+        label: "Follow MUBAS on X",
+        href: process.env.NEXT_PUBLIC_SOCIAL_X || "https://x.com/mubasmw",
+        key: "x",
+    },
+    {
+        name: "LinkedIn",
+        label: "Follow MUBAS on LinkedIn",
+        href: process.env.NEXT_PUBLIC_SOCIAL_LINKEDIN || "https://www.linkedin.com/company/mubasmw",
+        key: "linkedin",
+    },
+    {
+        name: "YouTube",
+        label: "Subscribe to MUBAS on YouTube",
+        href: process.env.NEXT_PUBLIC_SOCIAL_YOUTUBE || "https://www.youtube.com/@mubasmw",
+        key: "youtube",
+    },
+] as const

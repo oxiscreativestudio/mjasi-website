@@ -6,6 +6,8 @@ import { Card, CardContent } from '@/components/ui/card'
 import { useSetPassword } from '@/hooks/use-api'
 import { useToast } from '@/hooks/use-toast'
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
+import { JournalIdentity } from "@/components/shared/journal-identity"
+import { SITE_CONFIG } from "@/lib/constants"
 import { useAuth } from '@/contexts/auth-context'
 
 function SetPasswordForm() {
@@ -119,8 +121,13 @@ function SetPasswordForm() {
                 >
                     <div className="relative z-10 mt-auto">
                         <div className="space-y-8 max-w-lg">
-                            <h2 className="text-3xl font-bold">MJASI Portal</h2>
-                            <p className="text-gray-300">Securely set a new password and continue managing your submissions.</p>
+                            <div className="space-y-4">
+                                <h2 className="text-3xl font-bold">MJASI Portal</h2>
+                                <p className="text-gray-300">Securely set a new password and continue managing your submissions.</p>
+                            </div>
+                            <div className="pt-6 border-t border-white/10">
+                                <JournalIdentity variant="dark" showPublisher />
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -204,6 +211,10 @@ function SetPasswordForm() {
                                 </form>
                             </CardContent>
                         </Card>
+
+                        <p className="mt-4 text-center text-[11px] leading-relaxed text-gray-500 lg:hidden">
+                            {SITE_CONFIG.PUBLISHER_STATEMENT}
+                        </p>
                     </div>
                 </div>
             </main>

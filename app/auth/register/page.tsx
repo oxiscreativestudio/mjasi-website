@@ -4,6 +4,8 @@ import { FileText, Clock, Shield } from "@/components/ui/icons"
 import Link from "next/link"
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
+import { JournalIdentity } from "@/components/shared/journal-identity"
+import { SITE_CONFIG } from "@/lib/constants"
 
 export const metadata = {
   title: "Register - MJASI",
@@ -91,6 +93,10 @@ export default function RegisterPage() {
                   </div>
                 </div>
               </div>
+
+              <div className="pt-6 border-t border-white/10">
+                <JournalIdentity variant="dark" showPublisher />
+              </div>
             </div>
           </div>
         </div>
@@ -147,6 +153,10 @@ export default function RegisterPage() {
                 </div>
               </CardContent>
             </Card>
+
+            <p className="mt-4 text-center text-[11px] leading-relaxed text-gray-500 lg:hidden">
+              {SITE_CONFIG.PUBLISHER_STATEMENT}
+            </p>
           </div>
         </div>
       </main>

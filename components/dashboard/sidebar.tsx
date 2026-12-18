@@ -8,6 +8,7 @@ import { useAuth } from "@/contexts/auth-context"
 import { cn } from "@/lib/utils"
 import { BookOpen, FileText, Home, Users, ClipboardList, BookMarked, LayoutDashboard, UserPlus } from "@/components/ui/icons"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
+import { SITE_CONFIG } from "@/lib/constants"
 
 interface NavItem {
   href: string
@@ -127,11 +128,14 @@ export function DashboardSidebar() {
       </nav>
 
       {/* User Info */}
-      <div className="p-4 border-t border-gray-700">
+      <div className="p-4 border-t border-gray-700 space-y-2">
         <div className="px-3 py-2">
           <p className="text-sm font-medium text-white truncate">{user?.name}</p>
           <p className="text-xs text-gray-400 truncate">{user?.email}</p>
         </div>
+        <p className="px-3 text-[10px] leading-relaxed text-gray-400">
+          ISSN {SITE_CONFIG.ISSN_ONLINE} (Online) · {SITE_CONFIG.ISSN_PRINT} (Print)
+        </p>
       </div>
     </aside>
   )

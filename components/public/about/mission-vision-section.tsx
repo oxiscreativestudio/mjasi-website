@@ -5,7 +5,7 @@
  * @description Mission and vision section for about page
  */
 
-import { ContentSection } from "@/components/shared"
+import { ContentSection, JournalIdentity } from "@/components/shared"
 import { Eye, Target } from "@/components/ui/icons"
 
 export function MissionVisionSection() {
@@ -17,9 +17,10 @@ export function MissionVisionSection() {
                         <h2 className="mb-2 text-3xl font-semibold leading-[110%] tracking-tight text-mubas-dark-blue lg:text-4xl">
                             The Malawi Journal of Applied Sciences and Innovation 
                         </h2>
-                        <p className="mb-8 text-lg leading-relaxed text-gray-600">
+                        <p className="mb-6 text-lg leading-relaxed text-gray-600">
                             is an international, peer-reviewed, open-access journal of MUBAS that publishes original research and review articles across applied sciences.
                         </p>
+                        <JournalIdentity variant="light" showPublisher />
                     </div>
                     <div className="relative bg-mubas-gold/5">
                         <div className="absolute -top-10 -right-10 w-32 h-32 bg-mubas-gold/5 rounded-full blur-3xl" />

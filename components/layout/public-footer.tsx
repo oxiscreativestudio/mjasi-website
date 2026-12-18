@@ -2,6 +2,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { MapPin, Mail } from "@/components/ui/icons"
 import { MjasiLogo } from "@/components/shared/mjasi-logo"
+import { JournalIdentity } from "@/components/shared/journal-identity"
 
 export function PublicFooter() {
   const currentYear = new Date().getFullYear()
@@ -47,15 +48,25 @@ export function PublicFooter() {
           </FooterColumn>
         </div>
 
-        <div className="flex flex-row items-center gap-3 mt-8">
-          <Image
-            src="/mubas/mubas-logo.png"
-            alt="MUBAS"
-            width={48}
-            height={48}
-            className="h-16 w-16 shrink-0"
+        <div className="mt-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div className="flex flex-row items-center gap-3 shrink-0">
+            <Image
+              src="/mubas/mubas-logo.png"
+              alt="MUBAS"
+              width={48}
+              height={48}
+              className="h-16 w-16 shrink-0"
+            />
+            <MjasiLogo type="horizontal" color="inverse" width={135} alt="MJASI" className="h-16" />
+          </div>
+
+          <JournalIdentity
+            variant="dark"
+            align="right"
+            showPublisher
+            showSocial
+            className="w-full md:w-auto"
           />
-          <MjasiLogo type="horizontal" color="inverse" width={135} alt="MJASI" className="h-16" />
         </div>
 
         <div className="mt-8 flex flex-col gap-5 border-t border-white/30 py-6 text-xs text-[#53627b] md:flex-row md:items-center md:justify-between">

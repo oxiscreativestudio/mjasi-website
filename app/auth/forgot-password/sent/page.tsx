@@ -1,6 +1,7 @@
 import React from 'react'
 import { Card, CardContent } from '@/components/ui/card'
 import { JournalLogo as Logo } from "@/components/shared/journal-logo"
+import { SITE_CONFIG } from "@/lib/constants"
 import Link from 'next/link'
 
 export default function ForgotPasswordSentPage() {
@@ -36,6 +37,10 @@ export default function ForgotPasswordSentPage() {
                         </div>
                     </CardContent>
                 </Card>
+
+                <p className="mt-4 text-center text-[11px] leading-relaxed text-gray-500">
+                    {SITE_CONFIG.PUBLISHER_STATEMENT}
+                </p>
             </div>
         </div>
     )

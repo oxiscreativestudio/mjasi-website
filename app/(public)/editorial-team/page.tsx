@@ -92,7 +92,7 @@ export default function EditorialTeamPage() {
 
                 <section className="mt-16 grid gap-6 border-t border-gray-200 pt-8 md:grid-cols-[1fr_auto] md:items-center">
                     <div>
-                        <h2 className="text-xl font-semibold uppercase tracking-tight sm:text-2xl">
+                        <h2 className="text-2xl font-semibold tracking-tight sm:text-2xl">
                             Interested in contributing?
                         </h2>
                         <p className="mt-2 max-w-xl text-sm leading-relaxed text-gray-600">
@@ -100,12 +100,12 @@ export default function EditorialTeamPage() {
                         </p>
                     </div>
                     <div className="flex flex-wrap gap-3">
-                        <Button className="rounded-full bg-mubas-dark-blue px-5 text-white hover:bg-mubas-process-blue" asChild>
+                        <Button className="rounded-md bg-mubas-dark-blue px-5 text-white hover:bg-mubas-process-blue" asChild>
                             <Link href="/reviewers/volunteer">
                                 Become a reviewer <ArrowUpRight className="ml-1 size-4" />
                             </Link>
                         </Button>
-                        <Button variant="outline" className="rounded-full border-mubas-dark-blue/30 bg-transparent px-5 text-mubas-dark-blue hover:bg-mubas-neutral" asChild>
+                        <Button variant="outline" className="rounded-md border-mubas-dark-blue/30 bg-transparent px-5 text-mubas-dark-blue hover:bg-mubas-neutral" asChild>
                             <Link href="/contact">
                                 Contact us <Mail className="ml-1 size-4" />
                             </Link>

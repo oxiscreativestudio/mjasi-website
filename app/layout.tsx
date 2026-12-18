@@ -42,6 +42,11 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: ["/opengraph-image"],
   },
+  other: {
+    citation_journal_title: SITE_NAME,
+    citation_issn: SITE_CONFIG.ISSN_ONLINE,
+    citation_publisher: SITE_CONFIG.PUBLISHER,
+  },
 }
 
 import { SWRConfig } from "swr"
@@ -79,7 +84,18 @@ export default function RootLayout({
                   logo: `${SITE_URL}/brand-assets/mjasi-logos/mjas-horizontal-logo-primary.svg`,
                   parentOrganization: {
                     "@type": "CollegeOrUniversity",
-                    name: "Malawi University of Business and Applied Sciences",
+                    name: SITE_CONFIG.PUBLISHER,
+                  },
+                },
+                {
+                  "@type": "Periodical",
+                  name: SITE_NAME,
+                  alternateName: SITE_CONFIG.SHORT_NAME,
+                  url: SITE_URL,
+                  issn: [SITE_CONFIG.ISSN_ONLINE, SITE_CONFIG.ISSN_PRINT],
+                  publisher: {
+                    "@type": "CollegeOrUniversity",
+                    name: SITE_CONFIG.PUBLISHER,
                   },
                 },
                 {

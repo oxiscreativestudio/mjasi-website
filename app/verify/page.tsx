@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { CheckCircle, XCircle, Loader2, ArrowRight } from "@/components/ui/icons"
+import { SITE_CONFIG } from "@/lib/constants"
 
 function VerifyContent() {
     const router = useRouter()
@@ -34,7 +35,7 @@ function VerifyContent() {
     }, [success, router])
 
     return (
-        <div className="flex min-h-screen items-center justify-center bg-gray-50 p-4">
+        <div className="flex min-h-screen flex-col items-center justify-center gap-4 bg-gray-50 p-4">
             <Card className="w-full max-w-md">
                 <CardHeader className="text-center">
                     <div className="mb-4 flex justify-center">
@@ -84,6 +85,9 @@ function VerifyContent() {
                     )}
                 </CardContent>
             </Card>
+            <p className="max-w-md text-center text-[11px] leading-relaxed text-gray-500">
+                {SITE_CONFIG.PUBLISHER_STATEMENT}
+            </p>
         </div>
     )
 }

@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { HeroSection } from "@/components/shared"
+import { HeroSection, JournalIdentity } from "@/components/shared"
 import { Unlock, Globe, FileText, Info, ExternalLink } from "@/components/ui/icons"
 
 export const metadata: Metadata = {
@@ -53,9 +53,12 @@ export default function OpenAccessPage() {
                                         <Unlock className="h-5 w-5 text-mubas-gold" />
                                         <h4 className="font-semibold text-mubas-white uppercase tracking-wider text-xs">Diamond OA</h4>
                                     </div>
-                                    <p className="text-sm text-gray-300 leading-5">
+                                    <p className="text-sm text-gray-300 leading-5 mb-5">
                                         Supporting the free exchange of academic knowledge.
                                     </p>
+                                    <div className="border-t border-white/15 pt-4">
+                                        <JournalIdentity variant="dark" showPublisher />
+                                    </div>
                                 </div>
                             </div>
                         </div>

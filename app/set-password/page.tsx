@@ -13,6 +13,7 @@ import { useAuth } from "@/contexts/auth-context"
 import { useSetPassword } from "@/hooks/use-api"
 import { toast } from "sonner"
 import { Loader2, CheckCircle2, AlertCircle } from "@/components/ui/icons"
+import { SITE_CONFIG } from "@/lib/constants"
 
 const setPasswordSchema = z.object({
     password: z.string().min(8, "Password must be at least 8 characters"),
@@ -167,10 +168,13 @@ function SetPasswordForm() {
 
 export default function SetPasswordPage() {
     return (
-        <div className="flex min-h-screen items-center justify-center p-4 bg-gray-50">
+        <div className="flex min-h-screen flex-col items-center justify-center gap-4 p-4 bg-gray-50">
             <Suspense fallback={<Loader2 className="h-8 w-8 animate-spin text-mubas-process-blue" />}>
                 <SetPasswordForm />
             </Suspense>
+            <p className="max-w-md text-center text-[11px] leading-relaxed text-gray-500">
+                {SITE_CONFIG.PUBLISHER_STATEMENT}
+            </p>
         </div>
     )
 }

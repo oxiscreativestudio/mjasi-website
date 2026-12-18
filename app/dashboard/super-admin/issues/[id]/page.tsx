@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation"
 import Image from "next/image"
 
 import { RequireRole } from "@/components/require-role"
+import { SITE_CONFIG } from "@/lib/constants"
 import {
   Card,
   CardContent,
@@ -244,11 +245,11 @@ export default function SingleIssuePage({ params }: PageProps) {
                   </div>
                   <div className="flex gap-2">
                     <dt className="font-medium w-32">ISSN Print:</dt>
-                    <dd>{issue.issn_print || "N/A"}</dd>
+                    <dd>{issue.issn_print || SITE_CONFIG.ISSN_PRINT}</dd>
                   </div>
                   <div className="flex gap-2">
                     <dt className="font-medium w-32">ISSN Online:</dt>
-                    <dd>{issue.issn_online || "N/A"}</dd>
+                    <dd>{issue.issn_online || SITE_CONFIG.ISSN_ONLINE}</dd>
                   </div>
                   <div className="flex gap-2">
                     <dt className="font-medium w-32">DOI Prefix:</dt>
